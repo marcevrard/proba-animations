@@ -26,8 +26,8 @@
 <body>
   <a class="back" href="../index.html">← All modules</a>
   <h1>Module 5: Expectation and limit theorems</h1>
-  <p class="lead">Pick a law, drag <i>n</i> or press play; each animation has
-  its own options.</p>
+  <p class="lead">Pick a law or a rule, drag <i>n</i> or press play; each
+  animation has its own options.</p>
 
   <section>
     <h2>The law of large numbers</h2>
@@ -54,6 +54,37 @@
       √<i>n</i>(<i>X̄</i><sub><i>n</i></sub> − <i>μ</i>)/<i>σ</i> meets
       N(0, 1), and the page measures how close it gets as <i>n</i>
       grows.</span>
+    </a>
+  </section>
+  <section>
+    <h2>The post office problem</h2>
+    <a class="card" href="post-office/post-office.html">
+      <strong>Who leaves last? With dice, then in continuous time</strong>
+      <span>Bob and Claire are served at two counters, and Alice is next.
+      With dice, a client leaves when the dice meet the rule: two 6s, a
+      double, an even total… Every service then follows FS(<i>p</i>), which
+      is memoryless: when Alice reaches a counter, the client still there
+      needs as many throws as she does, on average. With one pair of dice
+      for the whole office, given to a counter at random, Alice is last with
+      probability exactly 1/2. If the pair alternates between the counters,
+      the other client throws first, and Alice is last more often. With a
+      pair per counter, two clients can leave in the same round, and the
+      probability is no longer 1/2. In continuous time, exponential services
+      also give 1/2, with no ties. A Weibull law, which is not memoryless,
+      moves it away from 1/2.</span>
+    </a>
+  </section>
+  <section>
+    <h2>The St. Petersburg paradox</h2>
+    <a class="card" href="st-petersburg/st-petersburg.html">
+      <strong>An infinite expectation, a game worth 21 €</strong>
+      <span>Flip a fair coin until heads, and win 2<sup><i>N</i></sup> €
+      after <i>N</i> flips. Every game length adds 1 € to the expected
+      gain, which is infinite, yet <i>E</i>(<i>N</i>) = 2. Play up to ten
+      million games: the mean gain never settles, and grows like
+      log₂ <i>n</i>. Cap what the bank can pay, and the game is worth
+      <i>K</i> + 1 € for a cap of 2<sup><i>K</i></sup> €: 21 € for a
+      million.</span>
     </a>
   </section>
 </body>

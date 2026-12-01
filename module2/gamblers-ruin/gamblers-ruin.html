@@ -1,0 +1,605 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The gambler's ruin</title>
+    <style>html, body {height: 100%;}</style>
+</head>
+<body>
+    <div style="height:744px; width:736px;">                        <script>window.PlotlyConfig = {MathJaxConfig: 'local'};</script>
+        <script charset="utf-8" src="../../plotly.min.js"></script>                <div id="gamblers-ruin" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("gamblers-ruin")) {                    Plotly.newPlot(                        "gamblers-ruin",                        [{"hoverinfo":"skip","line":{"color":"#c8c8c8","width":1},"mode":"lines","showlegend":false,"x":[],"y":[],"type":"scatter","xaxis":"x","yaxis":"y"},{"hoverinfo":"skip","line":{"color":"#1f77b4","width":1.6},"mode":"lines","showlegend":false,"x":[],"y":[],"type":"scatter","xaxis":"x","yaxis":"y"},{"hoverinfo":"skip","marker":{"line":{"color":"white","width":1.5},"size":9},"mode":"markers","showlegend":false,"x":[],"y":[],"type":"scatter","xaxis":"x","yaxis":"y"},{"hoverinfo":"skip","line":{"color":"#7f7f7f","dash":"dash","width":1},"mode":"lines","showlegend":false,"x":[],"y":[],"type":"scatter","xaxis":"x","yaxis":"y"},{"hoverinfo":"skip","line":{"color":"#7f7f7f","dash":"dash","width":1.5},"mode":"lines","name":"Fair game: \u003ci\u003ei\u003c\u002fi\u003e\u002f\u003ci\u003eN\u003c\u002fi\u003e","visible":true,"x":[],"y":[],"type":"scatter","xaxis":"x2","yaxis":"y2"},{"hoverinfo":"skip","line":{"color":"#1f77b4","width":2},"marker":{"color":"#1f77b4","size":4},"mode":"lines","name":"A breaks the bank","visible":true,"x":[],"y":[],"type":"scatter","xaxis":"x2","yaxis":"y2"},{"hoverinfo":"skip","line":{"color":"#ff7f0e","dash":"dash","width":1.5},"marker":{"color":"#ff7f0e","size":[0,9]},"mode":"lines+markers","showlegend":false,"visible":true,"x":[],"y":[],"type":"scatter","xaxis":"x2","yaxis":"y2"},{"hoverinfo":"skip","marker":{"color":"#ff7f0e","size":7,"symbol":"diamond"},"mode":"markers","name":"Games played","visible":true,"x":[],"y":[],"type":"scatter","xaxis":"x2","yaxis":"y2"},{"cliponaxis":false,"hoverinfo":"skip","line":{"color":"#7f7f7f","dash":"dot","width":1},"mode":"lines+text","showlegend":false,"text":["","roulette"],"textfont":{"color":"#7f7f7f","size":11},"textposition":"top center","visible":false,"x":[0.4864864864864865,0.4864864864864865],"y":[0,1.04],"type":"scatter","xaxis":"x2","yaxis":"y2"},{"hoverinfo":"skip","line":{"color":"#1f77b4","width":2},"mode":"lines","name":"A breaks the bank","visible":false,"x":[],"y":[],"type":"scatter","xaxis":"x2","yaxis":"y2"},{"hoverinfo":"skip","marker":{"color":"#7f7f7f","size":6},"mode":"markers","name":"Fair game: \u003ci\u003ei\u003c\u002fi\u003e\u002f\u003ci\u003eN\u003c\u002fi\u003e","visible":false,"x":[],"y":[],"type":"scatter","xaxis":"x2","yaxis":"y2"},{"hoverinfo":"skip","line":{"color":"#ff7f0e","dash":"dash","width":1.5},"marker":{"color":"#ff7f0e","size":[0,9]},"mode":"lines+markers","showlegend":false,"visible":false,"x":[],"y":[],"type":"scatter","xaxis":"x2","yaxis":"y2"},{"hoverinfo":"skip","marker":{"color":"#ff7f0e","size":7,"symbol":"diamond"},"mode":"markers","name":"Games played","visible":false,"x":[],"y":[],"type":"scatter","xaxis":"x2","yaxis":"y2"}],                        {"template":{"data":{"barpolar":[{"marker":{"line":{"color":"white","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"bar":[{"error_x":{"color":"rgb(36,36,36)"},"error_y":{"color":"rgb(36,36,36)"},"marker":{"line":{"color":"white","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"carpet":[{"aaxis":{"endlinecolor":"rgb(36,36,36)","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"rgb(36,36,36)"},"baxis":{"endlinecolor":"rgb(36,36,36)","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"rgb(36,36,36)"},"type":"carpet"}],"choropleth":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"type":"choropleth"}],"contourcarpet":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"type":"contourcarpet"}],"contour":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"colorscale":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"type":"contour"}],"heatmap":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"colorscale":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"type":"heatmap"}],"histogram2dcontour":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"colorscale":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"type":"histogram2dcontour"}],"histogram2d":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"colorscale":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"type":"histogram2d"}],"histogram":[{"marker":{"line":{"color":"white","width":0.6}},"type":"histogram"}],"mesh3d":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"type":"mesh3d"}],"parcoords":[{"line":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"parcoords"}],"pie":[{"automargin":true,"type":"pie"}],"scatter3d":[{"line":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scatter3d"}],"scattercarpet":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scattercarpet"}],"scattergeo":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scattergeo"}],"scattergl":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scattergl"}],"scattermap":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scattermap"}],"scatterpolargl":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scatterpolargl"}],"scatterpolar":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scatterpolar"}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"scatterternary":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scatterternary"}],"surface":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"colorscale":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"type":"surface"}],"table":[{"cells":{"fill":{"color":"rgb(237,237,237)"},"line":{"color":"white"}},"header":{"fill":{"color":"rgb(217,217,217)"},"line":{"color":"white"}},"type":"table"}]},"layout":{"annotationdefaults":{"arrowhead":0,"arrowwidth":1},"autotypenumbers":"strict","coloraxis":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"colorscale":{"diverging":[[0.0,"rgb(103,0,31)"],[0.1,"rgb(178,24,43)"],[0.2,"rgb(214,96,77)"],[0.3,"rgb(244,165,130)"],[0.4,"rgb(253,219,199)"],[0.5,"rgb(247,247,247)"],[0.6,"rgb(209,229,240)"],[0.7,"rgb(146,197,222)"],[0.8,"rgb(67,147,195)"],[0.9,"rgb(33,102,172)"],[1.0,"rgb(5,48,97)"]],"sequential":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"sequentialminus":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]]},"colorway":["#1F77B4","#FF7F0E","#2CA02C","#D62728","#9467BD","#8C564B","#E377C2","#7F7F7F","#BCBD22","#17BECF"],"font":{"color":"rgb(36,36,36)"},"geo":{"bgcolor":"white","lakecolor":"white","landcolor":"white","showlakes":true,"showland":true,"subunitcolor":"white"},"hoverlabel":{"align":"left"},"hovermode":"closest","paper_bgcolor":"white","plot_bgcolor":"white","polar":{"angularaxis":{"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside"},"bgcolor":"white","radialaxis":{"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside"}},"scene":{"xaxis":{"backgroundcolor":"white","gridcolor":"rgb(232,232,232)","gridwidth":2,"linecolor":"rgb(36,36,36)","showbackground":true,"showgrid":false,"showline":true,"ticks":"outside","zeroline":false,"zerolinecolor":"rgb(36,36,36)"},"yaxis":{"backgroundcolor":"white","gridcolor":"rgb(232,232,232)","gridwidth":2,"linecolor":"rgb(36,36,36)","showbackground":true,"showgrid":false,"showline":true,"ticks":"outside","zeroline":false,"zerolinecolor":"rgb(36,36,36)"},"zaxis":{"backgroundcolor":"white","gridcolor":"rgb(232,232,232)","gridwidth":2,"linecolor":"rgb(36,36,36)","showbackground":true,"showgrid":false,"showline":true,"ticks":"outside","zeroline":false,"zerolinecolor":"rgb(36,36,36)"}},"shapedefaults":{"fillcolor":"black","line":{"width":0},"opacity":0.3},"ternary":{"aaxis":{"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside"},"baxis":{"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside"},"bgcolor":"white","caxis":{"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside"}},"title":{"x":0.05},"xaxis":{"automargin":true,"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside","title":{"standoff":15},"zeroline":false,"zerolinecolor":"rgb(36,36,36)"},"yaxis":{"automargin":true,"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside","title":{"standoff":15},"zeroline":false,"zerolinecolor":"rgb(36,36,36)"}}},"xaxis":{"anchor":"y","domain":[0.0,0.4339622641509434],"fixedrange":true,"mirror":true,"showline":true,"ticks":"outside","showgrid":true,"gridcolor":"#ececec","gridwidth":1,"zeroline":false,"tickmode":"linear","tick0":0,"title":{"text":"\u003ci\u003et\u003c\u002fi\u003e [bets]","standoff":6},"range":[-4.166666666666667,100],"dtick":20},"yaxis":{"anchor":"x","domain":[0.0,0.6944444444444444],"fixedrange":true,"mirror":true,"showline":true,"ticks":"outside","showgrid":true,"gridcolor":"#ececec","gridwidth":1,"zeroline":false,"tickmode":"linear","tick0":0,"range":[-2.0,22.0],"dtick":4},"xaxis2":{"anchor":"y2","domain":[0.5660377358490566,1.0],"fixedrange":true,"mirror":true,"showline":true,"ticks":"outside","showgrid":true,"gridcolor":"#ececec","gridwidth":1,"zeroline":false,"tickmode":"linear","tick0":0,"title":{"standoff":6,"text":"\u003ci\u003ei\u003c\u002fi\u003e [\u20ac]"},"range":[-2.0,22.0],"dtick":4},"yaxis2":{"anchor":"x2","domain":[0.0,1.0],"fixedrange":true,"mirror":true,"showline":true,"ticks":"outside","showgrid":true,"gridcolor":"#ececec","gridwidth":1,"zeroline":false,"tickmode":"linear","tick0":0,"range":[-0.1,1.1],"dtick":0.2},"annotations":[{"font":{"size":16},"showarrow":false,"text":"Game 1","x":0.2169811320754717,"xanchor":"center","xref":"paper","y":1.0,"yanchor":"bottom","yref":"paper"},{"font":{"size":16},"showarrow":false,"text":"\u003ci\u003eP\u003c\u002fi\u003e(A breaks the bank) against \u003ci\u003ei\u003c\u002fi\u003e","x":0.7830188679245282,"xanchor":"center","xref":"paper","y":1.0,"yanchor":"bottom","yref":"paper"},{"align":"center","font":{"size":12},"showarrow":false,"text":"\u003ci\u003eX\u003c\u002fi\u003e\u003csub\u003e\u003ci\u003et\u003c\u002fi\u003e\u003c\u002fsub\u003e","width":42,"x":0.0,"xanchor":"right","xref":"paper","xshift":-29,"y":0.3472222222222222,"yanchor":"bottom","yref":"paper","yshift":3.0},{"align":"center","font":{"size":12},"showarrow":false,"text":"[\u20ac]","width":42,"x":0.0,"xanchor":"right","xref":"paper","xshift":-29,"y":0.3472222222222222,"yanchor":"top","yref":"paper","yshift":-3.0},{"align":"center","font":{"size":12},"showarrow":false,"text":"\u003ci\u003eP\u003c\u002fi\u003e","width":42,"x":0.5660377358490566,"xanchor":"right","xref":"paper","xshift":-29,"y":0.5,"yanchor":"bottom","yref":"paper","yshift":3.0},{"align":"center","font":{"size":12},"showarrow":false,"text":"[\u2013]","width":42,"x":0.5660377358490566,"xanchor":"right","xref":"paper","xshift":-29,"y":0.5,"yanchor":"top","yref":"paper","yshift":-3.0}],"margin":{"l":76,"r":24,"b":180,"t":276},"font":{"family":"Latin Modern Sans, CMU Sans Serif, Helvetica Neue, Arial, sans-serif","size":12},"title":{"subtitle":{"text":"A bets 1 \u20ac at a time against the bank, until one of them is broke:\u003cbr\u003ea random walk on the line from 0 to \u003ci\u003eN\u003c\u002fi\u003e"},"text":"The gambler's ruin","x":0.02,"yref":"container","y":0.978494623655914,"yanchor":"top"},"width":736,"height":744,"showlegend":true,"hovermode":false,"legend":{"font":{"size":12},"x":0.5760377358490566,"y":1.0,"xanchor":"left","yanchor":"top","bgcolor":"rgba(255, 255, 255, 0.85)","itemclick":false,"itemdoubleclick":false}},                        {"displayModeBar": false, "responsive": true}                    ).then(function(){
+                            
+var gd = document.getElementById("gamblers-ruin");
+var LAWS = {"roulette":{"order":null,"axes":[{}],"formulas":"<span><i>p</i> = 18/37 ≈ 0.486 (18 red of 37 numbers)</span><span><i>p</i><sub><i>i</i></sub> = <i>p</i>·<i>p</i><sub><i>i</i>+1</sub> + <i>q</i>·<i>p</i><sub><i>i</i>−1</sub></span><span><i>p</i><sub><i>i</i></sub> = (1 − (<i>q</i>/<i>p</i>)<sup><i>i</i></sup>)/(1 − (<i>q</i>/<i>p</i>)<sup><i>N</i></sup>), or <i>i</i>/<i>N</i> if <i>p</i> = 1/2</span>"},"coin":{"order":null,"axes":[{}],"formulas":"<span><i>p</i>: the slider</span><span><i>p</i><sub><i>i</i></sub> = <i>p</i>·<i>p</i><sub><i>i</i>+1</sub> + <i>q</i>·<i>p</i><sub><i>i</i>−1</sub></span><span><i>p</i><sub><i>i</i></sub> = (1 − (<i>q</i>/<i>p</i>)<sup><i>i</i></sup>)/(1 − (<i>q</i>/<i>p</i>)<sup><i>N</i></sup>), or <i>i</i>/<i>N</i> if <i>p</i> = 1/2</span>"}}, LAYOUTS = {"wide":{"width":736,"height":744,"relayout":{"annotations[0].x":0.2169811320754717,"annotations[1].x":0.7830188679245282,"annotations[1].y":1.0,"annotations[2].y":0.3472222222222222,"annotations[3].y":0.3472222222222222,"annotations[4].x":0.5660377358490566,"annotations[4].y":0.5,"annotations[5].x":0.5660377358490566,"annotations[5].y":0.5,"height":744,"legend.x":0.5760377358490566,"legend.y":1.0,"margin.b":180,"margin.t":276,"title.y":0.978494623655914,"width":736,"xaxis.domain":[0.0,0.4339622641509434],"xaxis2.domain":[0.5660377358490566,1.0],"yaxis.domain":[0.0,0.6944444444444444],"yaxis2.domain":[0.0,1.0]},"header":"left:76px;top:96px;width:644px","footer":"left:0px;top:612px;width:736px","tracks":{},"line":"left:76px;top:276px;width:276px;height:74px","legend":{"tl":{"legend.x":0.5760377358490566,"legend.y":1.0,"legend.xanchor":"left","legend.yanchor":"top"},"br":{"legend.x":1.0,"legend.y":0.01,"legend.xanchor":"right","legend.yanchor":"bottom"}}},"tall":{"width":432,"height":1202,"relayout":{"annotations[0].x":0.5,"annotations[1].x":0.5,"annotations[1].y":0.43243243243243246,"annotations[2].y":0.7094594594594594,"annotations[3].y":0.7094594594594594,"annotations[4].x":0.0,"annotations[4].y":0.21621621621621623,"annotations[5].x":0.0,"annotations[5].y":0.21621621621621623,"height":1202,"legend.x":0.01,"legend.y":0.43243243243243246,"margin.b":244,"margin.t":366,"title.y":0.9866888519134775,"width":432,"xaxis.domain":[0.0,1.0],"xaxis2.domain":[0.0,1.0],"yaxis.domain":[0.5675675675675675,0.8513513513513513],"yaxis2.domain":[0.0,0.43243243243243246]},"header":"left:16px;top:96px;width:400px","footer":"left:0px;top:1006px;width:432px","tracks":{},"line":"left:76px;top:366px;width:332px;height:74px","legend":{"tl":{"legend.x":0.01,"legend.y":0.43243243243243246,"legend.xanchor":"left","legend.yanchor":"top"},"br":{"legend.x":1.0,"legend.y":0.01,"legend.xanchor":"right","legend.yanchor":"bottom"}}}}, UNIT_TITLES = {};
+var TRACK_PAD = 10;
+var state = {"dist": "roulette", "layout": null, "zoom": 0, "p": 0.49, "i": 10, "b": 10, "view": 0, "params": {"roulette": {}, "coin": {}}}, tracks = [];
+
+function clamp(lo, hi) {
+  return function (v) { return Math.min(Math.max(v, lo), hi); };
+}
+// A number with d decimals, with a minus sign (and no "-0")
+function fmt(v, d) {
+  var s = v.toFixed(d);
+  if (Number(s) === 0) { s = (0).toFixed(d); }
+  return s.replace("-", "−");
+}
+// Buttons of a toggle (one pressed, by value), calling onchange(value)
+function toggle(buttons, value, onchange) {
+  buttons.forEach(function (btn) {
+    btn.setAttribute("aria-pressed", Number(btn.value) === value);
+    btn.addEventListener("click", function () {
+      if (btn.getAttribute("aria-pressed") === "true") { return; }
+      buttons.forEach(function (b) { b.setAttribute("aria-pressed", b === btn); });
+      onchange(Number(btn.value));
+    });
+  });
+}
+
+var style = document.createElement("style");
+style.textContent = "\n.anim-header, .anim-track, .anim-footer {position: absolute; z-index: 10;\n  box-sizing: border-box; font-family: Latin Modern Sans, CMU Sans Serif, Helvetica Neue, Arial, sans-serif; color: #242424;}\n.anim-header {display: flex; flex-direction: column; gap: 8px; font-size: 12px;\n  line-height: 1.35;}\n.anim-header sub, .anim-header sup {line-height: 0;}\n.anim-row {display: flex; align-items: center; gap: 18px; white-space: nowrap;}\n.anim-select {height: 26px; padding: 0 8px; font: inherit;\n  border: 1px solid #b8b8b8; border-radius: 6px; background: white;\n  color: inherit; cursor: pointer;}\n.anim-dist, .anim-unit, .anim-param {display: flex; align-items: center; gap: 8px;}\n.anim-dist select {width: 108px;}\n.anim-unit select {width: 60px;}\n.anim-group {display: flex; gap: 18px;}\n.anim-group[hidden] {display: none;}\n.anim-params {display: flex; align-items: center; gap: 10px;}\n.anim-param input {width: 68px; margin: 0; accent-color: #1f77b4; cursor: pointer;}\n.anim-param output {min-width: 46px;}\n.anim-reset, .anim-btn {flex: none; width: 24px; height: 24px; border: none;\n  border-radius: 50%; padding: 0; display: flex; align-items: center;\n  justify-content: center; background: #1f77b4; color: white;\n  font-family: sans-serif; font-size: 15px; cursor: pointer;\n  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);}\n.anim-reset:hover, .anim-btn:hover {filter: brightness(0.88);}\n.anim-reset:active, .anim-btn:active {filter: brightness(0.75);}\n.anim-formulas, .anim-readout {display: flex; flex-wrap: wrap; column-gap: 18px;\n  row-gap: 2px; white-space: nowrap;}\n.anim-readout {column-gap: 5px;}\n.anim-readout b {color: #ff7f0e;}\n.tall .anim-row {flex-wrap: wrap; row-gap: 8px;}\n.tall .anim-params {order: 1; flex-basis: 100%;}\n.anim-track {touch-action: none; cursor: pointer;}\n.anim-bar {position: absolute; background: #ff7f0e; border-radius: 2px;\n  pointer-events: none;}\n.anim-track:not(.anim-vertical) .anim-bar {top: calc(50% - 2px); height: 4px;}\n.anim-vertical .anim-bar {left: calc(50% - 2px); width: 4px;}\n.anim-dot {position: absolute; width: 14px; height: 14px; margin: -7px 0 0 -7px;\n  box-sizing: border-box; border-radius: 50%; background: #ff7f0e;\n  border: 2px solid white; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.35); cursor: grab;}\n.anim-track:not(.anim-vertical) .anim-dot {top: 50%;}\n.anim-vertical .anim-dot {left: 50%;}\n.anim-dot[data-tag]::after {content: attr(data-tag); position: absolute;\n  bottom: 15px; left: 50%; transform: translateX(-50%); font-size: 12px;\n  font-style: italic; color: #b35a00; white-space: nowrap; pointer-events: none;}\n.anim-footer {display: flex; flex-wrap: wrap; justify-content: center;\n  align-items: center; column-gap: 22px; row-gap: 6px; font-size: 12px;\n  white-space: nowrap;}\n.anim-footer > * {min-height: 26px; display: flex; align-items: center; gap: 8px;}\n.anim-toggle {display: flex; border: 1px solid #b8b8b8; border-radius: 6px;\n  overflow: hidden;}\n.anim-toggle button {min-width: 40px; height: 24px; border: none; padding: 0 10px;\n  font: inherit; color: inherit; background: white; cursor: pointer;}\n.anim-toggle button + button {border-left: 1px solid #b8b8b8;}\n.anim-toggle button:hover {background: #f0f0f0;}\n.anim-toggle button[aria-pressed=\"true\"] {background: #1f77b4; color: white;}\n.anim-hint {color: #6b6b6b;}\n.anim-footer > .anim-hint {display: block; min-height: 0;}\n.anim-footer > .anim-note {display: block; flex-basis: 100%; min-height: 0;\n  font-size: 11px; line-height: 1.2; color: #6b6b6b; white-space: normal;\n  text-align: center;}\n.anim-footer > .anim-note[hidden] {display: none;}\n.anim-note sub, .anim-note sup {line-height: 0;}\n.anim-math {white-space: nowrap;}\n.anim-header :focus-visible, .anim-footer :focus-visible,\n.anim-dot:focus-visible {outline: 2px solid #1f77b4;\n  outline-offset: 2px;}\n\n.anim-dist select {width: auto;}\n.anim-row {flex-wrap: wrap; row-gap: 8px;}\n.anim-own {display: flex; align-items: center; gap: 8px;}\n.anim-own[hidden] {display: none;}\n.anim-own input {width: 80px; margin: 0; accent-color: #1f77b4; cursor: pointer;}\n.anim-own output {min-width: 40px;}\n.anim-play {background: #2ca02c; font-size: 11px;}\n.anim-pause {background: #ff7f0e; font-size: 9px;}\n.anim-step, .anim-new, .anim-clear {height: 26px; padding: 0 10px; font: inherit;\n  color: inherit; background: white; border: 1px solid #b8b8b8;\n  border-radius: 6px; cursor: pointer;}\n.anim-step:hover, .anim-new:hover, .anim-clear:hover {background: #f0f0f0;}\n.anim-readout > * {flex-basis: 100%; white-space: normal;}\n.anim-readout b.anim-ref {color: #1f77b4;}\n.gr-line {position: absolute; z-index: 10; box-sizing: border-box;\n  display: flex; flex-direction: column; justify-content: space-between;\n  padding: 4px 0; font-family: Latin Modern Sans, CMU Sans Serif, Helvetica Neue, Arial, sans-serif; font-size: 11px; color: #6b6b6b;}\n.gr-ends {display: flex; justify-content: space-between;}\n.gr-ruin {color: #ff7f0e;}\n.gr-broke {color: #2ca02c;}\n.gr-track {position: relative; height: 14px; border-radius: 7px;\n  background: #e4e4e4; overflow: visible;}\n.gr-fill {position: absolute; left: 0; top: 0; bottom: 0; border-radius: 7px;\n  background: #1f77b4; opacity: 0.8;}\n.gr-ticks {position: absolute; inset: 0; border-radius: 7px; pointer-events: none;}\n.gr-chip {position: absolute; top: 50%; width: 22px; height: 22px;\n  margin: -11px 0 0 -11px; box-sizing: border-box; border-radius: 50%;\n  background: white; border: 4px dashed #1f77b4;\n  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.35);}\n.gr-chip.gr-won {border-color: #2ca02c;}\n.gr-chip.gr-ruined {border-color: #ff7f0e;}\n.gr-money {text-align: center; font-size: 12px; color: #242424;}\n";
+document.head.appendChild(style);
+gd.style.position = "relative";
+
+// Header: law, parameters, unit of x; formulas; readout. Footer: toggles and
+// hint.
+var header = document.createElement("div");
+header.className = "anim-header";
+header.innerHTML = "<div class=\"anim-row\"><label class=\"anim-dist\">Game<select class=\"anim-select\"><option value=\"roulette\">Roulette, on red</option><option value=\"coin\">Biased coin</option></select></label><div class=\"anim-params\"><div class=\"anim-group\" data-dist=\"roulette\" hidden></div><div class=\"anim-group\" data-dist=\"coin\" hidden></div><button type=\"button\" class=\"anim-reset\" style=\"display:none\" title=\"Default parameters\" aria-label=\"Default parameters\">↺</button></div><label class=\"anim-unit\" style=\"display:none\">Unit of x<select class=\"anim-select\"><option>€</option></select></label></div><div class=\"anim-formulas\"></div><div class=\"anim-readout\" aria-live=\"polite\"></div>";
+gd.appendChild(header);
+var distList = header.querySelector(".anim-dist select");
+var unit = header.querySelector(".anim-unit select");
+var formulas = header.querySelector(".anim-formulas");
+var readout = header.querySelector(".anim-readout");
+var footer = document.createElement("div");
+footer.className = "anim-footer";
+footer.innerHTML = "<div><button type=\"button\" class=\"anim-btn anim-play\" title=\"Play (Space)\" aria-label=\"Play\">▶︎</button><button type=\"button\" class=\"anim-btn anim-pause\" title=\"Pause (Space)\" aria-label=\"Pause\">❚❚</button></div><button type=\"button\" class=\"anim-step\">Bet</button><button type=\"button\" class=\"anim-new\">Fast: 1,000 games</button><button type=\"button\" class=\"anim-clear\">Reset</button><div class=\"anim-view\"><span>View</span><div class=\"anim-toggle\" role=\"group\" aria-label=\"View of the right panel\"><button type=\"button\" value=\"0\">Against <i>i</i></button><button type=\"button\" value=\"1\">Against <i>p</i></button></div></div><span class=\"anim-hint\">Bet 100 € against the bank's 100 €: how often do you win?</span><div class=\"anim-note\">Conditioning on the first bet: the game starts afresh from <span class=\"anim-math\"><i>i</i> + 1</span> or <span class=\"anim-math\"><i>i</i> − 1</span>. With <span class=\"anim-math\"><i>p</i> = 0.49</span> and 100 € each, A is ruined with probability 98.2%: whatever the strategy, a game with a negative expectation ruins the player in the long run.</div>";
+gd.appendChild(footer);
+
+// Parameters: one group of sliders per law (the others hidden), the values
+// shown in the unit of x (or its inverse, an inverse power, or none); a law
+// may keep two of them in order (LAWS[d].order: low, high, gap). The reset
+// button restores the defaults of the law. Both call the page's redraw().
+var DEFAULTS = JSON.parse(JSON.stringify(state.params));
+function showParams() {
+  header.querySelectorAll(".anim-param").forEach(function (p) {
+    var input = p.querySelector("input"), d = input.closest(".anim-group").dataset.dist;
+    var k = input.dataset.unit, u = " " + unit.value;
+    if (k === "inv") { u += "<sup>−1</sup>"; }
+    else if (k.indexOf("inv^") === 0) { u += "<sup>−" + k.slice(4) + "</sup>"; }
+    else if (k !== "x") { u = ""; }
+    p.querySelector("output").innerHTML = fmt(state.params[d][input.dataset.key], 1) + u;
+  });
+}
+header.querySelectorAll(".anim-param input").forEach(function (input) {
+  var d = input.closest(".anim-group").dataset.dist, key = input.dataset.key;
+  input.value = state.params[d][key];
+  input.addEventListener("input", function () {
+    var v = Number(input.value), p = state.params[d], o = LAWS[d].order;
+    if (o && key === o[0]) { v = Math.min(v, p[o[1]] - o[2]); }
+    if (o && key === o[1]) { v = Math.max(v, p[o[0]] + o[2]); }
+    v = Number(v.toFixed(1));
+    p[key] = v;
+    input.value = v;
+    showParams();
+    redraw();
+  });
+});
+header.querySelector(".anim-reset").addEventListener("click", function () {
+  var d = state.dist;
+  state.params[d] = Object.assign({}, DEFAULTS[d]);
+  header.querySelectorAll(".anim-param input").forEach(function (input) {
+    if (input.closest(".anim-group").dataset.dist === d) {
+      input.value = state.params[d][input.dataset.key];
+    }
+  });
+  showParams();
+  redraw();
+});
+unit.addEventListener("change", function () {
+  var layout = {};
+  Object.keys(UNIT_TITLES).forEach(function (k) {
+    layout[k] = UNIT_TITLES[k].split("__UNIT__").join(unit.value);
+  });
+  Plotly.relayout(gd, layout);
+  showParams();
+});
+// Law: its sliders, formulas and x axes (the page's selectLaw does the rest)
+function showLaw(d) {
+  state.dist = d;
+  distList.value = d;
+  header.querySelectorAll(".anim-group").forEach(function (g) {
+    g.hidden = g.dataset.dist !== d;
+  });
+  formulas.innerHTML = LAWS[d].formulas;
+  Plotly.relayout(gd, LAWS[d].axes[state.zoom]);
+}
+distList.addEventListener("change", function () {
+  selectLaw(distList.value);
+  if (history.replaceState) { history.replaceState(null, "", "#" + distList.value); }
+});
+// Zoom on x (state.zoom: 0, the full range; 1, zoomed): the x axes of the
+// law (and, through the ranges of the tracks, the dots)
+toggle(footer.querySelectorAll(".anim-zoom button"), state.zoom, function (z) {
+  state.zoom = z;
+  Plotly.relayout(gd, LAWS[state.dist].axes[z]);
+  redraw();
+});
+
+// Draggable dots on an axis (a track): spec {name, label, n (dots), vertical,
+// step (snap and arrow keys; Shift: ten), digits, tags (labels shown, or
+// none)}; hooks {range(): the axis range, values(): the values of the dots,
+// set(i, v): dot i moved to v, pick(v, values): the dot a press at v grabs
+// (null: the nearer)}
+function makeTrack(spec, hooks) {
+  var el = document.createElement("div"), bar = document.createElement("div");
+  var tr = {name: spec.name, el: el, bar: bar, dots: [], hooks: hooks, digits: spec.digits};
+  el.className = "anim-track" + (spec.vertical ? " anim-vertical" : "");
+  bar.className = "anim-bar";
+  el.appendChild(bar);
+  for (var j = 0; j < spec.n; j++) {
+    (function (i) {
+      var dot = document.createElement("div");
+      dot.className = "anim-dot";
+      dot.tabIndex = 0;
+      dot.setAttribute("role", "slider");
+      dot.setAttribute("aria-label", spec.label);
+      dot.setAttribute("aria-orientation", spec.vertical ? "vertical" : "horizontal");
+      if (spec.tags) { dot.setAttribute("data-tag", spec.tags[i]); }
+      dot.addEventListener("keydown", function (e) {
+        var d = {ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1}[e.key];
+        if (!d) { return; }
+        e.preventDefault();
+        hooks.set(i, hooks.values()[i] + d * spec.step * (e.shiftKey ? 10 : 1));
+      });
+      el.appendChild(dot);
+      tr.dots.push(dot);
+    })(j);
+  }
+  // Value under the pointer (the page may be scaled: measured on screen)
+  var at = function (e) {
+    var g = LAYOUTS[state.layout].tracks[tr.name], r = el.getBoundingClientRect();
+    var range = hooks.range();
+    var s = (g.vertical ? r.height : r.width) / (g.len + 2 * TRACK_PAD);
+    var t = ((g.vertical ? r.bottom - e.clientY : e.clientX - r.left) / s - TRACK_PAD) / g.len;
+    t = clamp(0, 1)(t);
+    return range[0] + t * (range[1] - range[0]);
+  };
+  // A press moves the dot it grabs there, then drags it
+  var drag = null;
+  el.addEventListener("pointerdown", function (e) {
+    e.preventDefault();
+    var v = at(e), vals = hooks.values();
+    drag = hooks.pick ? hooks.pick(v, vals) : null;
+    if (drag === null) {
+      drag = 0;
+      vals.forEach(function (w, i) {
+        if (Math.abs(v - w) < Math.abs(v - vals[drag])) { drag = i; }
+      });
+    }
+    el.setPointerCapture(e.pointerId);
+    tr.dots[drag].focus({preventScroll: true});
+    hooks.set(drag, v);
+  });
+  el.addEventListener("pointermove", function (e) {
+    if (drag !== null) { hooks.set(drag, at(e)); }
+  });
+  var end = function () { drag = null; };
+  el.addEventListener("pointerup", end);
+  el.addEventListener("pointercancel", end);
+  gd.appendChild(el);
+  tracks.push(tr);
+  return tr;
+}
+// Place the dots of a track at vals, the bar from bar[0] to bar[1] (null: no
+// bar), the dots not shown hidden (shown: booleans, or all)
+function placeTrack(tr, vals, bar, shown) {
+  var g = LAYOUTS[state.layout].tracks[tr.name], range = tr.hooks.range();
+  var pos = function (v) {
+    var t = (v - range[0]) / (range[1] - range[0]);
+    return TRACK_PAD + (g.vertical ? 1 - t : t) * g.len;
+  };
+  tr.dots.forEach(function (dot, i) {
+    dot.style[g.vertical ? "top" : "left"] = pos(vals[i]) + "px";
+    dot.style.display = shown && !shown[i] ? "none" : "";
+    dot.setAttribute("aria-valuenow", vals[i].toFixed(tr.digits));
+  });
+  var a = bar ? pos(bar[0]) : 0, b = bar ? pos(bar[1]) : 0;
+  tr.bar.style[g.vertical ? "top" : "left"] = Math.min(a, b) + "px";
+  tr.bar.style[g.vertical ? "height" : "width"] = Math.abs(b - a) + "px";
+}
+
+// Layouts: sizes, panels and titles (relayout), the header, footer and tracks
+function applyLayout(name) {
+  var L = LAYOUTS[name];
+  state.layout = name;
+  gd.classList.toggle("tall", name === "tall");
+  gd.style.width = L.width + "px";
+  gd.style.height = L.height + "px";
+  header.style.cssText = L.header;
+  footer.style.cssText = L.footer;
+  tracks.forEach(function (tr) { tr.el.style.cssText = L.tracks[tr.name].box; });
+  placeAll();
+  return Plotly.relayout(gd, L.relayout);
+}
+// Fit to the window: the layout that shows larger (the first if equal), as
+// one box scaled by a CSS transform (the plot is vector, sharp at any scale
+// and pixel density), up to 1.5 times its size, centred, with a
+// small margin
+var PAD = 8, box = gd.parentNode;
+document.body.style.margin = "0";
+box.style.overflow = "hidden";
+box.style.margin = PAD + "px auto";
+gd.style.transformOrigin = "0 0";
+function fit() {
+  var best = null, s = 0;
+  Object.keys(LAYOUTS).forEach(function (name) {
+    var L = LAYOUTS[name];
+    var k = Math.min((window.innerWidth - 2 * PAD) / L.width,
+                     (window.innerHeight - 2 * PAD) / L.height, 1.5);
+    if (best === null || k > s) { best = name; s = k; }
+  });
+  var done = best !== state.layout ? applyLayout(best) : Promise.resolve();
+  gd.style.transform = "scale(" + s + ")";
+  box.style.width = LAYOUTS[best].width * s + "px";
+  box.style.height = LAYOUTS[best].height * s + "px";
+  return done;
+}
+window.addEventListener("resize", function () { fit(); });
+// Start (called at the end of the page script): the law of the URL hash, the
+// layout (the first one replots the figure: draw once it is done)
+function start() {
+  Object.keys(LAWS).forEach(function (d) {
+    if (location.hash === "#" + d) { state.dist = d; }
+  });
+  return fit().then(function () {
+    showParams();
+    selectLaw(state.dist);
+  });
+}
+
+var TR = {"trails": 0, "path": 1, "end": 2, "walls": 3, "fair": 4, "curve": 5, "guide": 6, "sim": 7, "roulette": 8, "pcurve": 9, "pfair": 10, "pguide": 11, "psim": 12}, META = [null, null, null, null, 0, 0, 0, 0, 1, 1, 1, 1, 1], VIEWS = [{"annotations[1].text":"<i>P</i>(A breaks the bank) against <i>i</i>","xaxis2.title.text":"<i>i</i> [€]"},{"annotations[1].text":"<i>P</i>(A breaks the bank) against <i>p</i>","xaxis2.title.text":"<i>p</i> [–]"}], GAMES = {"roulette":{"p":0.4864864864864865},"coin":{"p":null}};
+var P_SLIDER = [0.4, 0.6, 0.005, 0.49], I_SLIDER = [1, 100, 1, 10], B_SLIDER = [1, 100, 1, 10];
+var P_AXIS = [0.38, 0.62, 0.05], MARKERS_MAX = 40;
+var FAST = 1000, TRAILS = 8, GAME_MS = 6000, BET_MS = 150;
+var PAUSE_MS = 1400, DRAW_MS = 33, SEED = null;
+var READOUT = "<span>A breaks the bank with probability <b class=\"anim-ref\">$pw</b> (a fair game: <i>i</i>/<i>N</i> = $fair); a game lasts $et bets on average</span><span>Games so far: $count; A broke the bank $nw ($sw%), was ruined $nr ($sr%); mean length, $ml bets</span>", LEFT_TITLES = {"start":"Game $g: A has $x €, the bank $y €","bet":"Game $g: bet $t","won":"Game $g: A breaks the bank (bet $t)","ruined":"Game $g: A is ruined (bet $t)"}, LINE_TEXT = {"ruin":"0 €: A ruined","broke":"$n €: bank broke","money":"A: <b>$x €</b> · bank: <b>$y €</b>"};
+var random = null, G = null, trails = [], tally = null, tmax = null;
+var playing = false, last = null, acc = 0, drawn = 0;
+var DEFAULTS_OWN = {p: state.p, i: state.i, b: state.b};
+
+// Random numbers: Math.random, or a generator seeded with SEED (mulberry32),
+// started once per load
+function generator() {
+  if (SEED === null) { return Math.random; }
+  var a = SEED >>> 0;
+  return function () {
+    a = (a + 0x6D2B79F5) >>> 0;
+    var t = Math.imul(a ^ (a >>> 15), a | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+// A nice level at or above x (1, 1.5, 2, 3, 4, 5, 6, 8 times a power of 10)
+// and its tick step
+function nice(x) {
+  var e = Math.pow(10, Math.floor(Math.log10(Math.max(x, 1)))), m = Math.max(x, 1) / e;
+  var L = [[1, 0.2], [1.5, 0.3], [2, 0.4], [3, 0.5], [4, 1], [5, 1], [6, 1], [8, 2], [10, 2]];
+  for (var k = 0; k < L.length; k++) {
+    if (m <= L[k][0] * (1 + 1e-12)) { return [L[k][0] * e, L[k][1] * e]; }
+  }
+}
+function group(v) { return String(v).replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
+
+// The game's p (roulette: fixed; coin: the slider), the total N
+function prob() { var g = GAMES[state.dist]; return g.p !== null ? g.p : state.p; }
+function total() { return state.i + state.b; }
+// Exact: P(A breaks the bank) from i of N, and the expected number of bets
+function pWin(p, i, n) {
+  if (Math.abs(p - 0.5) < 1e-9) { return i / n; }
+  var r = (1 - p) / p;
+  return (1 - Math.pow(r, i)) / (1 - Math.pow(r, n));
+}
+function eBets(p, i, n) {
+  if (Math.abs(p - 0.5) < 1e-9) { return i * (n - i); }
+  var d = 1 - 2 * p;
+  return i / d - n / d * pWin(p, i, n);
+}
+
+// A game: t bets, A's fortune x, its path (if recorded), the outcome
+function newGame() { return {t: 0, x: state.i, path: [state.i], done: false, won: false}; }
+function bet(g, p, n, rec) {
+  g.t++;
+  g.x += random() < p ? 1 : -1;
+  if (rec) { g.path.push(g.x); }
+  if (g.x <= 0 || g.x >= n) { g.done = true; g.won = g.x >= n; }
+}
+function runGame(rec) {
+  var g = newGame(), p = prob(), n = total();
+  if (!rec) { g.path = null; }
+  while (!g.done) { bet(g, p, n, rec); }
+  return g;
+}
+function resetTally() { tally = {count: 0, won: 0, bets: 0}; trails = []; }
+function count(g) {
+  tally.count++;
+  tally.bets += g.t;
+  if (g.won) { tally.won++; }
+}
+function keep(g) {
+  if (!g.path) { return; }
+  trails.push(g.path);
+  if (trails.length > TRAILS) { trails.shift(); }
+}
+
+// Sliders of the header row: the coin's p, A's money, the bank's money
+function own(label, s, value, digits, unit, onInput) {
+  var el = document.createElement("label"), input = document.createElement("input"),
+    out = document.createElement("output");
+  el.className = "anim-own";
+  el.innerHTML = label;
+  input.type = "range";
+  input.min = s[0];
+  input.max = s[1];
+  input.step = s[2];
+  input.value = value;
+  el.appendChild(input);
+  el.appendChild(out);
+  header.querySelector(".anim-row").appendChild(el);
+  var show = function () { out.innerHTML = Number(input.value).toFixed(digits) + unit; };
+  input.addEventListener("input", function () {
+    onInput(Number(Number(input.value).toFixed(3)));
+    show();
+  });
+  show();
+  return {el: el, input: input, show: show};
+}
+var pSlider = own("<i>p</i>", P_SLIDER, state.p, 3, "", function (v) { state.p = v; redraw(); });
+var iSlider = own("A's money <i>i</i>", I_SLIDER, state.i, 0, " €", function (v) {
+  state.i = v;
+  redraw();
+});
+var bSlider = own("Bank's <i>N</i> − <i>i</i>", B_SLIDER, state.b, 0, " €", function (v) {
+  state.b = v;
+  redraw();
+});
+var resetButton = header.querySelector(".anim-reset");
+resetButton.style.display = "";
+resetButton.addEventListener("click", function () {
+  state.p = DEFAULTS_OWN.p;
+  state.i = DEFAULTS_OWN.i;
+  state.b = DEFAULTS_OWN.b;
+  [[pSlider, "p"], [iSlider, "i"], [bSlider, "b"]].forEach(function (s) {
+    s[0].input.value = state[s[1]];
+    s[0].show();
+  });
+  redraw();
+});
+
+// The line, HTML over the plot: its ends, A's share of the money and the
+// chip at A's fortune, the money of each
+var line = document.createElement("div");
+line.className = "gr-line";
+line.innerHTML = "<div class=\"gr-ends\"><span class=\"gr-ruin\"></span><span class=\"gr-broke\"></span></div><div class=\"gr-track\"><div class=\"gr-fill\"></div><div class=\"gr-ticks\"></div><div class=\"gr-chip\"></div></div><div class=\"gr-money\"></div>";
+gd.appendChild(line);
+function drawLine() {
+  var n = total(), x = G.x, pct = 100 * x / n;
+  line.querySelector(".gr-ruin").innerHTML = LINE_TEXT.ruin;
+  line.querySelector(".gr-broke").innerHTML = LINE_TEXT.broke.replace("$n", n);
+  line.querySelector(".gr-fill").style.width = pct + "%";
+  var chip = line.querySelector(".gr-chip");
+  chip.style.left = pct + "%";
+  chip.className = "gr-chip" + (G.done ? (G.won ? " gr-won" : " gr-ruined") : "");
+  // A tick per euro, up to 50 €
+  line.querySelector(".gr-ticks").style.background = n <= 50
+    ? "repeating-linear-gradient(to right, transparent 0, transparent calc(" +
+      100 / n + "% - 1px), rgba(255, 255, 255, 0.9) calc(" + 100 / n + "% - 1px), " +
+      "rgba(255, 255, 255, 0.9) " + 100 / n + "%)"
+    : "none";
+  line.querySelector(".gr-money").innerHTML = LINE_TEXT.money.replace("$x", x)
+    .replace("$y", n - x);
+}
+// The walk: the trails, the current path, its end, the walls 0 and N; the
+// bets axis up to the nice level above the bets and the expected length
+function drawWalk() {
+  var n = total(), tx = [], ty = [], k;
+  trails.forEach(function (path) {
+    for (k = 0; k < path.length; k++) { tx.push(k); ty.push(path[k]); }
+    tx.push(null);
+    ty.push(null);
+  });
+  var px = [];
+  for (k = 0; k < G.path.length; k++) { px.push(k); }
+  var end = G.done ? [[G.t], [G.x], [G.won ? "#2ca02c" : "#ff7f0e"]] : [[], [], []];
+  Plotly.restyle(gd, {
+    x: [tx, px, end[0], [0, 1e9, null, 0, 1e9]],
+    y: [ty, G.path, end[1], [0, 0, null, n, n]],
+    "marker.color": [undefined, undefined, end[2], undefined]
+  }, [TR.trails, TR.path, TR.end, TR.walls]);
+  var lev = nice(Math.max(G.t, eBets(prob(), state.i, n)));
+  if (tmax !== lev[0]) {
+    tmax = lev[0];
+    Plotly.relayout(gd, {"xaxis.range": [-tmax / 24, tmax], "xaxis.dtick": lev[1]});
+  }
+}
+// The y axis of the walk and the x axis of the first view: 0 to N, with a
+// margin of 1/12 of the panel
+function moneyAxes() {
+  var n = total(), lev = nice(n);
+  Plotly.relayout(gd, {
+    "yaxis.range": [-n / 10, 1.1 * n], "yaxis.dtick": lev[1],
+    "xaxis2.range": state.view === 0 ? [-n / 10, 1.1 * n] : [P_AXIS[0], P_AXIS[1]],
+    "xaxis2.dtick": state.view === 0 ? lev[1] : P_AXIS[2]
+  });
+}
+// The right panel: against i (the curve for every i of N, the fair game) or
+// against p (the curve for the stakes); the current setting and the share of
+// the games played
+function drawView() {
+  var p = prob(), n = total(), i = state.i, pw = pWin(p, i, n), xs = [], ys = [], k;
+  var share = tally.count ? [tally.won / tally.count] : [];
+  if (state.view === 0) {
+    var fair = [];
+    for (k = 0; k <= n; k++) { xs.push(k); ys.push(pWin(p, k, n)); fair.push(k / n); }
+    Plotly.restyle(gd, {
+      x: [xs, xs, [i, i], share.length ? [i] : []],
+      y: [ys, fair, [-0.1, pw], share],
+      mode: ["lines" + (n <= MARKERS_MAX ? "+markers" : ""), undefined, undefined, undefined]
+    }, [TR.curve, TR.fair, TR.guide, TR.sim]);
+  } else {
+    for (k = 0; k <= 200; k++) {
+      var pk = P_SLIDER[0] + (P_SLIDER[1] - P_SLIDER[0]) * k / 200;
+      xs.push(pk);
+      ys.push(pWin(pk, i, n));
+    }
+    Plotly.restyle(gd, {
+      x: [xs, [0.5], [p, p], share.length ? [p] : []],
+      y: [ys, [i / n], [-0.1, pw], share]
+    }, [TR.pcurve, TR.pfair, TR.pguide, TR.psim]);
+  }
+}
+function pct(a, b) { return b ? fmt(100 * a / b, 1) : "–"; }
+// The lines: the exact values, the tally
+function stats() {
+  var p = prob(), n = total(), c = tally.count;
+  var parts = {
+    "$pw": fmt(pWin(p, state.i, n), 4), "$fair": fmt(state.i / n, 4),
+    "$et": group(fmt(eBets(p, state.i, n), 1)), "$count": group(c),
+    "$nw": group(tally.won), "$nr": group(c - tally.won),
+    "$sw": pct(tally.won, c), "$sr": pct(c - tally.won, c),
+    "$ml": c ? group(fmt(tally.bets / c, 1)) : "–"
+  };
+  var text = READOUT;
+  Object.keys(parts).forEach(function (k) { text = text.split(k).join(parts[k]); });
+  readout.innerHTML = text.replace(/–%/g, "–");
+}
+// Everything: the title of the game, the line, the walk, the view, the lines
+function draw() {
+  var key = G.done ? (G.won ? "won" : "ruined") : G.t ? "bet" : "start";
+  var title = LEFT_TITLES[key].replace("$g", group(tally.count + (G.done ? 0 : 1)))
+    .replace("$t", group(G.t)).replace("$x", state.i).replace("$y", state.b);
+  Plotly.relayout(gd, {"annotations[0].text": title});
+  drawLine();
+  drawWalk();
+  drawView();
+  stats();
+}
+
+// View of the right panel (state.view: 0, against i; 1, against p): its
+// traces (META: the view of each, null for both panels), titles, axes, and
+// the legend's corner, one the curves leave free: against i, the top left if
+// p <= 1/2 (the curve under the diagonal), else the bottom right; against p,
+// the bottom right (written into every layout, so that a change of layout
+// keeps it)
+function show() {
+  var vis = META.map(function (m) { return m === null || m === state.view; });
+  Plotly.restyle(gd, {visible: vis}, META.map(function (m, i) { return i; }));
+  var corner = state.view === 0 && prob() <= 0.5 ? "tl" : "br";
+  Object.keys(LAYOUTS).forEach(function (n) {
+    Object.assign(LAYOUTS[n].relayout, LAYOUTS[n].legend[corner]);
+  });
+  Plotly.relayout(gd, Object.assign({}, VIEWS[state.view],
+    state.layout ? LAYOUTS[state.layout].legend[corner] : {}));
+  moneyAxes();
+}
+toggle(footer.querySelectorAll(".anim-view button"), state.view, function (v) {
+  state.view = v;
+  show();
+  draw();
+});
+// A new game or setting: the coin's slider shown for the coin only, a new
+// tally and game
+function selectLaw(d) {
+  showLaw(d);
+  pSlider.el.hidden = GAMES[d].p !== null;
+  redraw();
+}
+function redraw() {
+  stop();
+  resetTally();
+  G = newGame();
+  tmax = null;
+  show();
+  draw();
+}
+// The line follows the layout
+function placeAll() { line.style.cssText = LAYOUTS[state.layout].line; }
+
+// Play: bets at a pace that makes a game last about GAME_MS (at most one
+// every BET_MS), redrawn every DRAW_MS at most; a pause after a game, then a
+// new one. Pause stops it (and so do Bet, Fast and Reset).
+function stop() {
+  playing = false;
+  last = null;
+}
+function finish() {
+  count(G);
+  keep(G);
+}
+function frame(now) {
+  if (!playing) { return; }
+  var dt = last === null ? 0 : now - last;
+  last = now;
+  acc += dt;
+  if (G.done) {
+    if (acc >= PAUSE_MS) { acc = 0; G = newGame(); draw(); drawn = now; }
+  } else {
+    var p = prob(), n = total();
+    var rate = Math.max(eBets(p, state.i, n) / GAME_MS, 1 / BET_MS);
+    var k = Math.floor(acc * rate);
+    acc -= k / rate;
+    for (var j = 0; j < k && !G.done; j++) { bet(G, p, n, true); }
+    if (G.done) { finish(); acc = 0; }
+    if (k && (G.done || now - drawn >= DRAW_MS)) { drawn = now; draw(); }
+  }
+  requestAnimationFrame(frame);
+}
+function play() {
+  if (playing) { return; }
+  playing = true;
+  last = null;
+  acc = 0;
+  requestAnimationFrame(frame);
+}
+footer.querySelector(".anim-play").addEventListener("click", play);
+footer.querySelector(".anim-pause").addEventListener("click", stop);
+footer.querySelector(".anim-step").addEventListener("click", function () {
+  stop();
+  if (G.done) {
+    G = newGame();
+  } else {
+    bet(G, prob(), total(), true);
+    if (G.done) { finish(); }
+  }
+  draw();
+});
+footer.querySelector(".anim-new").addEventListener("click", function () {
+  stop();
+  for (var k = 0; k < FAST; k++) {
+    G = runGame(k >= FAST - TRAILS);
+    count(G);
+    keep(G);
+  }
+  draw();
+});
+footer.querySelector(".anim-clear").addEventListener("click", function () { redraw(); });
+// Space plays or pauses (not when a list or button has the focus: it acts on
+// it)
+document.addEventListener("keydown", function (e) {
+  var tag = (e.target.tagName || "").toLowerCase();
+  if (e.code !== "Space" || tag === "select" || tag === "button" || tag === "input") {
+    return;
+  }
+  e.preventDefault();
+  (playing ? stop : play)();
+});
+
+// Start: the generator, a first game, the layout (the game of the URL hash)
+random = generator();
+resetTally();
+G = newGame();
+start();
+
+                        })                };            </script>        </div>
+</body>
+</html>

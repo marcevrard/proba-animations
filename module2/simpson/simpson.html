@@ -1,0 +1,587 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Simpson's paradox</title>
+    <style>html, body {height: 100%;}</style>
+</head>
+<body>
+    <div style="height:814px; width:736px;">                        <script>window.PlotlyConfig = {MathJaxConfig: 'local'};</script>
+        <script charset="utf-8" src="../../plotly.min.js"></script>                <div id="simpson" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("simpson")) {                    Plotly.newPlot(                        "simpson",                        [{"hoverinfo":"skip","legend":"legend2","marker":{"color":"#1f77b4","line":{"color":"#1f77b4","width":0},"size":8,"symbol":"circle"},"mode":"markers","name":"Rich, Democrat","x":[],"y":[],"type":"scatter","xaxis":"x","yaxis":"y"},{"hoverinfo":"skip","legend":"legend2","marker":{"color":"#d62728","line":{"color":"#d62728","width":0},"size":8,"symbol":"circle"},"mode":"markers","name":"Rich, Republican","x":[],"y":[],"type":"scatter","xaxis":"x","yaxis":"y"},{"hoverinfo":"skip","legend":"legend2","marker":{"color":"#1f77b4","line":{"color":"#1f77b4","width":1.8},"size":8,"symbol":"circle-open"},"mode":"markers","name":"Poor, Democrat","x":[],"y":[],"type":"scatter","xaxis":"x","yaxis":"y"},{"hoverinfo":"skip","legend":"legend2","marker":{"color":"#d62728","line":{"color":"#d62728","width":1.8},"size":8,"symbol":"circle-open"},"mode":"markers","name":"Poor, Republican","x":[],"y":[],"type":"scatter","xaxis":"x","yaxis":"y"},{"hoverinfo":"skip","mode":"text","showlegend":false,"textfont":{"size":11},"textposition":"top center","x":[],"y":[],"type":"scatter","xaxis":"x","yaxis":"y"},{"hoverinfo":"skip","line":{"color":"#7f7f7f","width":2},"mode":"lines","showlegend":false,"visible":true,"x":[],"y":[],"type":"scatter","xaxis":"x2","yaxis":"y2"},{"hoverinfo":"skip","line":{"color":"#ff7f0e","width":3},"mode":"lines","showlegend":false,"visible":true,"x":[],"y":[],"type":"scatter","xaxis":"x2","yaxis":"y2"},{"cliponaxis":false,"hoverinfo":"skip","marker":{"color":"#1f77b4","size":9},"mode":"markers+text","name":"Rich","textfont":{"size":11},"textposition":"middle left","visible":true,"x":[],"y":[],"type":"scatter","xaxis":"x2","yaxis":"y2"},{"cliponaxis":false,"hoverinfo":"skip","marker":{"color":"#1f77b4","line":{"color":"#1f77b4","width":2.2},"size":9,"symbol":"circle-open"},"mode":"markers+text","name":"Poor","textfont":{"size":11},"textposition":"middle right","visible":true,"x":[],"y":[],"type":"scatter","xaxis":"x2","yaxis":"y2"},{"hoverinfo":"skip","line":{"color":"#1f77b4","width":2},"mode":"lines","name":"Rich","visible":false,"x":[],"y":[],"type":"scatter","xaxis":"x2","yaxis":"y2"},{"hoverinfo":"skip","line":{"color":"#1f77b4","dash":"dash","width":2},"mode":"lines","name":"Poor","visible":false,"x":[],"y":[],"type":"scatter","xaxis":"x2","yaxis":"y2"},{"hoverinfo":"skip","line":{"color":"#ff7f0e","dash":"dot","width":1.2},"mode":"lines","showlegend":false,"visible":false,"x":[],"y":[],"type":"scatter","xaxis":"x2","yaxis":"y2"},{"cliponaxis":false,"hoverinfo":"skip","marker":{"color":"#1f77b4","size":9},"mode":"markers+text","showlegend":false,"textfont":{"size":11},"textposition":"top left","visible":false,"x":[],"y":[],"type":"scatter","xaxis":"x2","yaxis":"y2"},{"cliponaxis":false,"hoverinfo":"skip","marker":{"color":"#1f77b4","line":{"color":"#1f77b4","width":2.2},"size":9,"symbol":"circle-open"},"mode":"markers+text","showlegend":false,"textfont":{"size":11},"textposition":"bottom right","visible":false,"x":[],"y":[],"type":"scatter","xaxis":"x2","yaxis":"y2"}],                        {"template":{"data":{"barpolar":[{"marker":{"line":{"color":"white","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"bar":[{"error_x":{"color":"rgb(36,36,36)"},"error_y":{"color":"rgb(36,36,36)"},"marker":{"line":{"color":"white","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"carpet":[{"aaxis":{"endlinecolor":"rgb(36,36,36)","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"rgb(36,36,36)"},"baxis":{"endlinecolor":"rgb(36,36,36)","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"rgb(36,36,36)"},"type":"carpet"}],"choropleth":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"type":"choropleth"}],"contourcarpet":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"type":"contourcarpet"}],"contour":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"colorscale":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"type":"contour"}],"heatmap":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"colorscale":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"type":"heatmap"}],"histogram2dcontour":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"colorscale":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"type":"histogram2dcontour"}],"histogram2d":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"colorscale":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"type":"histogram2d"}],"histogram":[{"marker":{"line":{"color":"white","width":0.6}},"type":"histogram"}],"mesh3d":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"type":"mesh3d"}],"parcoords":[{"line":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"parcoords"}],"pie":[{"automargin":true,"type":"pie"}],"scatter3d":[{"line":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scatter3d"}],"scattercarpet":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scattercarpet"}],"scattergeo":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scattergeo"}],"scattergl":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scattergl"}],"scattermap":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scattermap"}],"scatterpolargl":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scatterpolargl"}],"scatterpolar":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scatterpolar"}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"scatterternary":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scatterternary"}],"surface":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"colorscale":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"type":"surface"}],"table":[{"cells":{"fill":{"color":"rgb(237,237,237)"},"line":{"color":"white"}},"header":{"fill":{"color":"rgb(217,217,217)"},"line":{"color":"white"}},"type":"table"}]},"layout":{"annotationdefaults":{"arrowhead":0,"arrowwidth":1},"autotypenumbers":"strict","coloraxis":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"colorscale":{"diverging":[[0.0,"rgb(103,0,31)"],[0.1,"rgb(178,24,43)"],[0.2,"rgb(214,96,77)"],[0.3,"rgb(244,165,130)"],[0.4,"rgb(253,219,199)"],[0.5,"rgb(247,247,247)"],[0.6,"rgb(209,229,240)"],[0.7,"rgb(146,197,222)"],[0.8,"rgb(67,147,195)"],[0.9,"rgb(33,102,172)"],[1.0,"rgb(5,48,97)"]],"sequential":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"sequentialminus":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]]},"colorway":["#1F77B4","#FF7F0E","#2CA02C","#D62728","#9467BD","#8C564B","#E377C2","#7F7F7F","#BCBD22","#17BECF"],"font":{"color":"rgb(36,36,36)"},"geo":{"bgcolor":"white","lakecolor":"white","landcolor":"white","showlakes":true,"showland":true,"subunitcolor":"white"},"hoverlabel":{"align":"left"},"hovermode":"closest","paper_bgcolor":"white","plot_bgcolor":"white","polar":{"angularaxis":{"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside"},"bgcolor":"white","radialaxis":{"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside"}},"scene":{"xaxis":{"backgroundcolor":"white","gridcolor":"rgb(232,232,232)","gridwidth":2,"linecolor":"rgb(36,36,36)","showbackground":true,"showgrid":false,"showline":true,"ticks":"outside","zeroline":false,"zerolinecolor":"rgb(36,36,36)"},"yaxis":{"backgroundcolor":"white","gridcolor":"rgb(232,232,232)","gridwidth":2,"linecolor":"rgb(36,36,36)","showbackground":true,"showgrid":false,"showline":true,"ticks":"outside","zeroline":false,"zerolinecolor":"rgb(36,36,36)"},"zaxis":{"backgroundcolor":"white","gridcolor":"rgb(232,232,232)","gridwidth":2,"linecolor":"rgb(36,36,36)","showbackground":true,"showgrid":false,"showline":true,"ticks":"outside","zeroline":false,"zerolinecolor":"rgb(36,36,36)"}},"shapedefaults":{"fillcolor":"black","line":{"width":0},"opacity":0.3},"ternary":{"aaxis":{"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside"},"baxis":{"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside"},"bgcolor":"white","caxis":{"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside"}},"title":{"x":0.05},"xaxis":{"automargin":true,"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside","title":{"standoff":15},"zeroline":false,"zerolinecolor":"rgb(36,36,36)"},"yaxis":{"automargin":true,"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside","title":{"standoff":15},"zeroline":false,"zerolinecolor":"rgb(36,36,36)"}}},"xaxis":{"anchor":"y","domain":[0.0,0.4339622641509434],"fixedrange":true,"mirror":true,"showline":true,"ticks":"outside","showgrid":true,"gridcolor":"#ececec","gridwidth":1,"zeroline":false,"tickmode":"linear","tick0":0,"visible":false,"range":[-0.8,22.3]},"yaxis":{"anchor":"x","domain":[0.0,1.0],"fixedrange":true,"mirror":true,"showline":true,"ticks":"outside","showgrid":true,"gridcolor":"#ececec","gridwidth":1,"zeroline":false,"tickmode":"linear","tick0":0,"visible":false,"range":[-9.7,2.9]},"xaxis2":{"anchor":"y2","domain":[0.5660377358490566,1.0],"fixedrange":true,"mirror":true,"showline":true,"ticks":"outside","showgrid":true,"gridcolor":"#ececec","gridwidth":1,"zeroline":false,"tickmode":"array","tick0":0,"title":{"standoff":6,"text":""},"range":[-0.55,2.8],"tickvals":[0,1,2.25],"ticktext":["Blue state","Red state","Both states"]},"yaxis2":{"anchor":"x2","domain":[0.0,1.0],"fixedrange":true,"mirror":true,"showline":true,"ticks":"outside","showgrid":true,"gridcolor":"#ececec","gridwidth":1,"zeroline":false,"tickmode":"array","tick0":0,"range":[-0.1,1.28],"tickvals":[0,0.2,0.4,0.6,0.8,1]},"annotations":[{"font":{"size":16},"showarrow":false,"text":"Rates in each group, and pooled","x":0.7830188679245282,"xanchor":"center","xref":"paper","y":1.0,"yanchor":"bottom","yref":"paper"},{"align":"center","font":{"size":12},"showarrow":false,"text":"Rates in each group, and pooled","width":42,"x":0.5660377358490566,"xanchor":"right","xref":"paper","xshift":-29,"y":0.5,"yanchor":"bottom","yref":"paper","yshift":3.0},{"align":"center","font":{"size":12},"showarrow":false,"text":"[\u2013]","width":42,"x":0.5660377358490566,"xanchor":"right","xref":"paper","xshift":-29,"y":0.5,"yanchor":"top","yref":"paper","yshift":-3.0}],"margin":{"l":76,"r":24,"b":180,"t":362},"font":{"family":"Latin Modern Sans, CMU Sans Serif, Helvetica Neue, Arial, sans-serif","size":12},"title":{"subtitle":{"text":"One class does worse in each group, yet better once the groups are\u003cbr\u003epooled: the weights of the groups reverse the comparison"},"text":"Simpson's paradox","x":0.02,"yref":"container","y":0.9803439803439803,"yanchor":"top"},"width":736,"height":814,"showlegend":true,"hovermode":false,"legend":{"font":{"size":12},"bgcolor":"rgba(255, 255, 255, 0.85)","itemclick":false,"itemdoubleclick":false,"orientation":"h","x":0.5760377358490566,"y":1.0,"xanchor":"left","yanchor":"top"},"legend2":{"bgcolor":"rgba(255, 255, 255, 0.85)","itemclick":false,"itemdoubleclick":false,"font":{"size":12},"orientation":"h","x":0.0,"y":0.0,"xanchor":"left","yanchor":"top"}},                        {"displayModeBar": false, "responsive": true}                    ).then(function(){
+                            
+var gd = document.getElementById("simpson");
+var LAWS = {"states":{"order":null,"axes":[{}],"formulas":"<span><i>P</i>(<i>D</i> | <i>R</i>, <i>B</i>) < <i>P</i>(<i>D</i> | ¬<i>R</i>, <i>B</i>)</span><span><i>P</i>(<i>D</i> | <i>R</i>, ¬<i>B</i>) < <i>P</i>(<i>D</i> | ¬<i>R</i>, ¬<i>B</i>)</span><span>but <i>P</i>(<i>D</i> | <i>R</i>) > <i>P</i>(<i>D</i> | ¬<i>R</i>)</span><span><i>P</i>(<i>D</i> | <i>R</i>) = <i>P</i>(<i>D</i> | <i>R</i>, <i>B</i>) <i>P</i>(<i>B</i> | <i>R</i>) + <i>P</i>(<i>D</i> | <i>R</i>, ¬<i>B</i>) <i>P</i>(¬<i>B</i> | <i>R</i>)</span>"},"doctors":{"order":null,"axes":[{}],"formulas":"<span><i>P</i>(<i>A</i> | <i>B</i>, <i>C</i>) < <i>P</i>(<i>A</i> | ¬<i>B</i>, <i>C</i>)</span><span><i>P</i>(<i>A</i> | <i>B</i>, ¬<i>C</i>) < <i>P</i>(<i>A</i> | ¬<i>B</i>, ¬<i>C</i>)</span><span>but <i>P</i>(<i>A</i> | <i>B</i>) > <i>P</i>(<i>A</i> | ¬<i>B</i>)</span><span><i>P</i>(<i>A</i> | <i>B</i>) = <i>P</i>(<i>A</i> | <i>B</i>, <i>C</i>) <i>P</i>(<i>C</i> | <i>B</i>) + <i>P</i>(<i>A</i> | <i>B</i>, ¬<i>C</i>) <i>P</i>(¬<i>C</i> | <i>B</i>)</span>"}}, LAYOUTS = {"wide":{"width":736,"height":814,"relayout":{"annotations[0].x":0.7830188679245282,"annotations[0].y":1.0,"annotations[1].x":0.5660377358490566,"annotations[1].y":0.5,"annotations[2].x":0.5660377358490566,"annotations[2].y":0.5,"height":814,"legend.x":0.5760377358490566,"legend.y":1.0,"legend2.y":0.0,"margin.b":180,"margin.t":362,"title.y":0.9803439803439803,"width":736,"xaxis.domain":[0.0,0.4339622641509434],"xaxis2.domain":[0.5660377358490566,1.0],"yaxis.domain":[0.0,1.0],"yaxis2.domain":[0.0,1.0]},"header":"left:76px;top:96px;width:644px","footer":"left:0px;top:682px;width:736px","tracks":{}},"tall":{"width":432,"height":1206,"relayout":{"annotations[0].x":0.5,"annotations[0].y":0.4246575342465754,"annotations[1].x":0.0,"annotations[1].y":0.2123287671232877,"annotations[2].x":0.0,"annotations[2].y":0.2123287671232877,"height":1206,"legend.x":0.01,"legend.y":0.4246575342465754,"legend2.y":0.5753424657534247,"margin.b":212,"margin.t":410,"title.y":0.9867330016583747,"width":432,"xaxis.domain":[0.0,1.0],"xaxis2.domain":[0.0,1.0],"yaxis.domain":[0.5753424657534247,1.0],"yaxis2.domain":[0.0,0.4246575342465754]},"header":"left:16px;top:96px;width:400px","footer":"left:0px;top:1042px;width:432px","tracks":{}}}, UNIT_TITLES = {};
+var TRACK_PAD = 10;
+var state = {"dist": "states", "layout": null, "zoom": 0, "arrange": 0, "view": 0, "params": {"states": {}, "doctors": {}}}, tracks = [];
+
+function clamp(lo, hi) {
+  return function (v) { return Math.min(Math.max(v, lo), hi); };
+}
+// A number with d decimals, with a minus sign (and no "-0")
+function fmt(v, d) {
+  var s = v.toFixed(d);
+  if (Number(s) === 0) { s = (0).toFixed(d); }
+  return s.replace("-", "−");
+}
+// Buttons of a toggle (one pressed, by value), calling onchange(value)
+function toggle(buttons, value, onchange) {
+  buttons.forEach(function (btn) {
+    btn.setAttribute("aria-pressed", Number(btn.value) === value);
+    btn.addEventListener("click", function () {
+      if (btn.getAttribute("aria-pressed") === "true") { return; }
+      buttons.forEach(function (b) { b.setAttribute("aria-pressed", b === btn); });
+      onchange(Number(btn.value));
+    });
+  });
+}
+
+var style = document.createElement("style");
+style.textContent = "\n.anim-header, .anim-track, .anim-footer {position: absolute; z-index: 10;\n  box-sizing: border-box; font-family: Latin Modern Sans, CMU Sans Serif, Helvetica Neue, Arial, sans-serif; color: #242424;}\n.anim-header {display: flex; flex-direction: column; gap: 8px; font-size: 12px;\n  line-height: 1.35;}\n.anim-header sub, .anim-header sup {line-height: 0;}\n.anim-row {display: flex; align-items: center; gap: 18px; white-space: nowrap;}\n.anim-select {height: 26px; padding: 0 8px; font: inherit;\n  border: 1px solid #b8b8b8; border-radius: 6px; background: white;\n  color: inherit; cursor: pointer;}\n.anim-dist, .anim-unit, .anim-param {display: flex; align-items: center; gap: 8px;}\n.anim-dist select {width: 108px;}\n.anim-unit select {width: 60px;}\n.anim-group {display: flex; gap: 18px;}\n.anim-group[hidden] {display: none;}\n.anim-params {display: flex; align-items: center; gap: 10px;}\n.anim-param input {width: 68px; margin: 0; accent-color: #1f77b4; cursor: pointer;}\n.anim-param output {min-width: 46px;}\n.anim-reset, .anim-btn {flex: none; width: 24px; height: 24px; border: none;\n  border-radius: 50%; padding: 0; display: flex; align-items: center;\n  justify-content: center; background: #1f77b4; color: white;\n  font-family: sans-serif; font-size: 15px; cursor: pointer;\n  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);}\n.anim-reset:hover, .anim-btn:hover {filter: brightness(0.88);}\n.anim-reset:active, .anim-btn:active {filter: brightness(0.75);}\n.anim-formulas, .anim-readout {display: flex; flex-wrap: wrap; column-gap: 18px;\n  row-gap: 2px; white-space: nowrap;}\n.anim-readout {column-gap: 5px;}\n.anim-readout b {color: #ff7f0e;}\n.tall .anim-row {flex-wrap: wrap; row-gap: 8px;}\n.tall .anim-params {order: 1; flex-basis: 100%;}\n.anim-track {touch-action: none; cursor: pointer;}\n.anim-bar {position: absolute; background: #ff7f0e; border-radius: 2px;\n  pointer-events: none;}\n.anim-track:not(.anim-vertical) .anim-bar {top: calc(50% - 2px); height: 4px;}\n.anim-vertical .anim-bar {left: calc(50% - 2px); width: 4px;}\n.anim-dot {position: absolute; width: 14px; height: 14px; margin: -7px 0 0 -7px;\n  box-sizing: border-box; border-radius: 50%; background: #ff7f0e;\n  border: 2px solid white; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.35); cursor: grab;}\n.anim-track:not(.anim-vertical) .anim-dot {top: 50%;}\n.anim-vertical .anim-dot {left: 50%;}\n.anim-dot[data-tag]::after {content: attr(data-tag); position: absolute;\n  bottom: 15px; left: 50%; transform: translateX(-50%); font-size: 12px;\n  font-style: italic; color: #b35a00; white-space: nowrap; pointer-events: none;}\n.anim-footer {display: flex; flex-wrap: wrap; justify-content: center;\n  align-items: center; column-gap: 22px; row-gap: 6px; font-size: 12px;\n  white-space: nowrap;}\n.anim-footer > * {min-height: 26px; display: flex; align-items: center; gap: 8px;}\n.anim-toggle {display: flex; border: 1px solid #b8b8b8; border-radius: 6px;\n  overflow: hidden;}\n.anim-toggle button {min-width: 40px; height: 24px; border: none; padding: 0 10px;\n  font: inherit; color: inherit; background: white; cursor: pointer;}\n.anim-toggle button + button {border-left: 1px solid #b8b8b8;}\n.anim-toggle button:hover {background: #f0f0f0;}\n.anim-toggle button[aria-pressed=\"true\"] {background: #1f77b4; color: white;}\n.anim-hint {color: #6b6b6b;}\n.anim-footer > .anim-hint {display: block; min-height: 0;}\n.anim-footer > .anim-note {display: block; flex-basis: 100%; min-height: 0;\n  font-size: 11px; line-height: 1.2; color: #6b6b6b; white-space: normal;\n  text-align: center;}\n.anim-footer > .anim-note[hidden] {display: none;}\n.anim-note sub, .anim-note sup {line-height: 0;}\n.anim-math {white-space: nowrap;}\n.anim-header :focus-visible, .anim-footer :focus-visible,\n.anim-dot:focus-visible {outline: 2px solid #1f77b4;\n  outline-offset: 2px;}\n\n.anim-dist select {width: auto;}\n.anim-row {flex-wrap: wrap; row-gap: 8px;}\n.sm-table {flex-basis: 100%; display: grid;\n  grid-template-columns: auto repeat(3, auto); justify-content: start;\n  column-gap: 12px; row-gap: 4px; align-items: center;}\n.sm-table .sm-head {font-size: 11px; color: #6b6b6b; text-align: center;}\n.sm-table .sm-cell {display: flex; align-items: center; gap: 6px;}\n.sm-table input {width: 60px; margin: 0; accent-color: #1f77b4; cursor: pointer;}\n.sm-table output {min-width: 34px; text-align: right;}\n.sm-table .sm-w input {accent-color: #ff7f0e;}\n.anim-play {background: #2ca02c; font-size: 11px;}\n.anim-pause {background: #ff7f0e; font-size: 9px;}\n.anim-readout > * {flex-basis: 100%; white-space: normal;}\n.anim-readout b.anim-ref {color: #ff7f0e;}\n";
+document.head.appendChild(style);
+gd.style.position = "relative";
+
+// Header: law, parameters, unit of x; formulas; readout. Footer: toggles and
+// hint.
+var header = document.createElement("div");
+header.className = "anim-header";
+header.innerHTML = "<div class=\"anim-row\"><label class=\"anim-dist\">Story<select class=\"anim-select\"><option value=\"states\">Red and blue states</option><option value=\"doctors\">Doctors Alice and Bob</option></select></label><div class=\"anim-params\"><div class=\"anim-group\" data-dist=\"states\" hidden></div><div class=\"anim-group\" data-dist=\"doctors\" hidden></div><button type=\"button\" class=\"anim-reset\" style=\"display:none\" title=\"Default parameters\" aria-label=\"Default parameters\">↺</button></div><label class=\"anim-unit\" style=\"display:none\">Unit of x<select class=\"anim-select\"><option>%</option></select></label></div><div class=\"anim-formulas\"></div><div class=\"anim-readout\" aria-live=\"polite\"></div>";
+gd.appendChild(header);
+var distList = header.querySelector(".anim-dist select");
+var unit = header.querySelector(".anim-unit select");
+var formulas = header.querySelector(".anim-formulas");
+var readout = header.querySelector(".anim-readout");
+var footer = document.createElement("div");
+footer.className = "anim-footer";
+footer.innerHTML = "<div><button type=\"button\" class=\"anim-btn anim-play\" title=\"Play (Space)\" aria-label=\"Play\">▶︎</button><button type=\"button\" class=\"anim-btn anim-pause\" title=\"Pause (Space)\" aria-label=\"Pause\">❚❚</button></div><div class=\"anim-arrange\"><span>Group by</span><div class=\"anim-toggle\" role=\"group\" aria-label=\"Grouping of the dots\"><button type=\"button\" value=\"0\">State</button><button type=\"button\" value=\"1\">Income</button></div></div><div class=\"anim-view\"><span>View</span><div class=\"anim-toggle\" role=\"group\" aria-label=\"View of the right panel\"><button type=\"button\" value=\"0\">Rates</button><button type=\"button\" value=\"1\">Weights</button></div></div><span class=\"anim-hint\">Make the two shares equal: does the reversal survive?</span><div class=\"anim-note\">Within each state, richer voters lean Republican, yet the richer state votes Democrat (as in the midterm question). The state is the confounder: it acts on both income and vote, and the rich are not spread evenly (80% of them live in the Blue state). Pooling weights each class's rates by where it lives, and the weights reverse the comparison.</div>";
+gd.appendChild(footer);
+
+// Parameters: one group of sliders per law (the others hidden), the values
+// shown in the unit of x (or its inverse, an inverse power, or none); a law
+// may keep two of them in order (LAWS[d].order: low, high, gap). The reset
+// button restores the defaults of the law. Both call the page's redraw().
+var DEFAULTS = JSON.parse(JSON.stringify(state.params));
+function showParams() {
+  header.querySelectorAll(".anim-param").forEach(function (p) {
+    var input = p.querySelector("input"), d = input.closest(".anim-group").dataset.dist;
+    var k = input.dataset.unit, u = " " + unit.value;
+    if (k === "inv") { u += "<sup>−1</sup>"; }
+    else if (k.indexOf("inv^") === 0) { u += "<sup>−" + k.slice(4) + "</sup>"; }
+    else if (k !== "x") { u = ""; }
+    p.querySelector("output").innerHTML = fmt(state.params[d][input.dataset.key], 1) + u;
+  });
+}
+header.querySelectorAll(".anim-param input").forEach(function (input) {
+  var d = input.closest(".anim-group").dataset.dist, key = input.dataset.key;
+  input.value = state.params[d][key];
+  input.addEventListener("input", function () {
+    var v = Number(input.value), p = state.params[d], o = LAWS[d].order;
+    if (o && key === o[0]) { v = Math.min(v, p[o[1]] - o[2]); }
+    if (o && key === o[1]) { v = Math.max(v, p[o[0]] + o[2]); }
+    v = Number(v.toFixed(1));
+    p[key] = v;
+    input.value = v;
+    showParams();
+    redraw();
+  });
+});
+header.querySelector(".anim-reset").addEventListener("click", function () {
+  var d = state.dist;
+  state.params[d] = Object.assign({}, DEFAULTS[d]);
+  header.querySelectorAll(".anim-param input").forEach(function (input) {
+    if (input.closest(".anim-group").dataset.dist === d) {
+      input.value = state.params[d][input.dataset.key];
+    }
+  });
+  showParams();
+  redraw();
+});
+unit.addEventListener("change", function () {
+  var layout = {};
+  Object.keys(UNIT_TITLES).forEach(function (k) {
+    layout[k] = UNIT_TITLES[k].split("__UNIT__").join(unit.value);
+  });
+  Plotly.relayout(gd, layout);
+  showParams();
+});
+// Law: its sliders, formulas and x axes (the page's selectLaw does the rest)
+function showLaw(d) {
+  state.dist = d;
+  distList.value = d;
+  header.querySelectorAll(".anim-group").forEach(function (g) {
+    g.hidden = g.dataset.dist !== d;
+  });
+  formulas.innerHTML = LAWS[d].formulas;
+  Plotly.relayout(gd, LAWS[d].axes[state.zoom]);
+}
+distList.addEventListener("change", function () {
+  selectLaw(distList.value);
+  if (history.replaceState) { history.replaceState(null, "", "#" + distList.value); }
+});
+// Zoom on x (state.zoom: 0, the full range; 1, zoomed): the x axes of the
+// law (and, through the ranges of the tracks, the dots)
+toggle(footer.querySelectorAll(".anim-zoom button"), state.zoom, function (z) {
+  state.zoom = z;
+  Plotly.relayout(gd, LAWS[state.dist].axes[z]);
+  redraw();
+});
+
+// Draggable dots on an axis (a track): spec {name, label, n (dots), vertical,
+// step (snap and arrow keys; Shift: ten), digits, tags (labels shown, or
+// none)}; hooks {range(): the axis range, values(): the values of the dots,
+// set(i, v): dot i moved to v, pick(v, values): the dot a press at v grabs
+// (null: the nearer)}
+function makeTrack(spec, hooks) {
+  var el = document.createElement("div"), bar = document.createElement("div");
+  var tr = {name: spec.name, el: el, bar: bar, dots: [], hooks: hooks, digits: spec.digits};
+  el.className = "anim-track" + (spec.vertical ? " anim-vertical" : "");
+  bar.className = "anim-bar";
+  el.appendChild(bar);
+  for (var j = 0; j < spec.n; j++) {
+    (function (i) {
+      var dot = document.createElement("div");
+      dot.className = "anim-dot";
+      dot.tabIndex = 0;
+      dot.setAttribute("role", "slider");
+      dot.setAttribute("aria-label", spec.label);
+      dot.setAttribute("aria-orientation", spec.vertical ? "vertical" : "horizontal");
+      if (spec.tags) { dot.setAttribute("data-tag", spec.tags[i]); }
+      dot.addEventListener("keydown", function (e) {
+        var d = {ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1}[e.key];
+        if (!d) { return; }
+        e.preventDefault();
+        hooks.set(i, hooks.values()[i] + d * spec.step * (e.shiftKey ? 10 : 1));
+      });
+      el.appendChild(dot);
+      tr.dots.push(dot);
+    })(j);
+  }
+  // Value under the pointer (the page may be scaled: measured on screen)
+  var at = function (e) {
+    var g = LAYOUTS[state.layout].tracks[tr.name], r = el.getBoundingClientRect();
+    var range = hooks.range();
+    var s = (g.vertical ? r.height : r.width) / (g.len + 2 * TRACK_PAD);
+    var t = ((g.vertical ? r.bottom - e.clientY : e.clientX - r.left) / s - TRACK_PAD) / g.len;
+    t = clamp(0, 1)(t);
+    return range[0] + t * (range[1] - range[0]);
+  };
+  // A press moves the dot it grabs there, then drags it
+  var drag = null;
+  el.addEventListener("pointerdown", function (e) {
+    e.preventDefault();
+    var v = at(e), vals = hooks.values();
+    drag = hooks.pick ? hooks.pick(v, vals) : null;
+    if (drag === null) {
+      drag = 0;
+      vals.forEach(function (w, i) {
+        if (Math.abs(v - w) < Math.abs(v - vals[drag])) { drag = i; }
+      });
+    }
+    el.setPointerCapture(e.pointerId);
+    tr.dots[drag].focus({preventScroll: true});
+    hooks.set(drag, v);
+  });
+  el.addEventListener("pointermove", function (e) {
+    if (drag !== null) { hooks.set(drag, at(e)); }
+  });
+  var end = function () { drag = null; };
+  el.addEventListener("pointerup", end);
+  el.addEventListener("pointercancel", end);
+  gd.appendChild(el);
+  tracks.push(tr);
+  return tr;
+}
+// Place the dots of a track at vals, the bar from bar[0] to bar[1] (null: no
+// bar), the dots not shown hidden (shown: booleans, or all)
+function placeTrack(tr, vals, bar, shown) {
+  var g = LAYOUTS[state.layout].tracks[tr.name], range = tr.hooks.range();
+  var pos = function (v) {
+    var t = (v - range[0]) / (range[1] - range[0]);
+    return TRACK_PAD + (g.vertical ? 1 - t : t) * g.len;
+  };
+  tr.dots.forEach(function (dot, i) {
+    dot.style[g.vertical ? "top" : "left"] = pos(vals[i]) + "px";
+    dot.style.display = shown && !shown[i] ? "none" : "";
+    dot.setAttribute("aria-valuenow", vals[i].toFixed(tr.digits));
+  });
+  var a = bar ? pos(bar[0]) : 0, b = bar ? pos(bar[1]) : 0;
+  tr.bar.style[g.vertical ? "top" : "left"] = Math.min(a, b) + "px";
+  tr.bar.style[g.vertical ? "height" : "width"] = Math.abs(b - a) + "px";
+}
+
+// Layouts: sizes, panels and titles (relayout), the header, footer and tracks
+function applyLayout(name) {
+  var L = LAYOUTS[name];
+  state.layout = name;
+  gd.classList.toggle("tall", name === "tall");
+  gd.style.width = L.width + "px";
+  gd.style.height = L.height + "px";
+  header.style.cssText = L.header;
+  footer.style.cssText = L.footer;
+  tracks.forEach(function (tr) { tr.el.style.cssText = L.tracks[tr.name].box; });
+  placeAll();
+  return Plotly.relayout(gd, L.relayout);
+}
+// Fit to the window: the layout that shows larger (the first if equal), as
+// one box scaled by a CSS transform (the plot is vector, sharp at any scale
+// and pixel density), up to 1.5 times its size, centred, with a
+// small margin
+var PAD = 8, box = gd.parentNode;
+document.body.style.margin = "0";
+box.style.overflow = "hidden";
+box.style.margin = PAD + "px auto";
+gd.style.transformOrigin = "0 0";
+function fit() {
+  var best = null, s = 0;
+  Object.keys(LAYOUTS).forEach(function (name) {
+    var L = LAYOUTS[name];
+    var k = Math.min((window.innerWidth - 2 * PAD) / L.width,
+                     (window.innerHeight - 2 * PAD) / L.height, 1.5);
+    if (best === null || k > s) { best = name; s = k; }
+  });
+  var done = best !== state.layout ? applyLayout(best) : Promise.resolve();
+  gd.style.transform = "scale(" + s + ")";
+  box.style.width = LAYOUTS[best].width * s + "px";
+  box.style.height = LAYOUTS[best].height * s + "px";
+  return done;
+}
+window.addEventListener("resize", function () { fit(); });
+// Start (called at the end of the page script): the law of the URL hash, the
+// layout (the first one replots the figure: draw once it is done)
+function start() {
+  Object.keys(LAWS).forEach(function (d) {
+    if (location.hash === "#" + d) { state.dist = d; }
+  });
+  return fit().then(function () {
+    showParams();
+    selectLaw(state.dist);
+  });
+}
+
+var TR = {"d01": 0, "d00": 1, "d11": 2, "d10": 3, "titles": 4, "segs": 5, "segPool": 6, "pts1": 7, "pts2": 8, "seg1": 9, "seg2": 10, "wguides": 11, "pool1": 12, "pool2": 13}, META = [null, null, null, null, null, 0, 0, 0, 0, 1, 1, 1, 1, 1], VIEWS = [{"annotations[1].text":"Rates in each group, and pooled","xaxis2.title.text":"","xaxis2.range":[-0.55,2.8],"xaxis2.tickmode":"array","xaxis2.tickvals":[0,1,2.25]},{"annotations[1].text":"Pooled rate: a weighted mean","xaxis2.range":[-0.1,1.1],"xaxis2.tickmode":"linear","xaxis2.dtick":0.2}], STORIES = {"states":{"groups":["Blue state","Red state"],"g_short":["Blue","Red"],"classes":["Rich","Poor"],"c_short":["rich","poor"],"events":{"Y":"<i>D</i>","X":"<i>R</i>","G":"<i>B</i>","nX":"¬<i>R</i>","nG":"¬<i>B</i>"},"w":[80,20],"r":[[60,20],[75,35]],"arrange":["State","Income"],"pooled":"Both states","table":["<i>P</i>(Democrat)","Blue state","Red state","Share in Blue"],"paradox":"the rich vote less Democrat in each state, but more in both states pooled","note":"Within each state, richer voters lean Republican, yet the richer state votes Democrat (as in the midterm question). The state is the confounder: it acts on both income and vote, and the rich are not spread evenly (80% of them live in the Blue state). Pooling weights each class's rates by where it lives, and the weights reverse the comparison.","colors":["#1f77b4","#d62728"],"dotNames":["Rich, Democrat","Rich, Republican","Poor, Democrat","Poor, Republican"],"views":[{"xaxis2.ticktext":["Blue state","Red state","Both states"]},{"xaxis2.title.text":"Share living in the Blue state [–]"}]},"doctors":{"groups":["Heart surgery","Bandage removal"],"g_short":["heart","bandage"],"classes":["Dr Bob","Dr Alice"],"c_short":["Bob","Alice"],"events":{"Y":"<i>A</i>","X":"<i>B</i>","G":"<i>C</i>","nX":"¬<i>B</i>","nG":"¬<i>C</i>"},"w":[10,90],"r":[[20,90],[78,100]],"arrange":["Procedure","Doctor"],"pooled":"Both","table":["<i>P</i>(success)","Heart","Bandage","Share heart"],"paradox":"Dr Bob succeeds less for each procedure, but more overall","note":"Dr Alice does better for each procedure, but Dr Bob does better overall: he mostly removes bandages, which seldom fail, while she mostly operates on hearts (the notes' example). The type of procedure is the confounder: it acts on both the doctor and the success. Correlation does not imply causation.","colors":["#1f77b4","#b8b8b8"],"dotNames":["Dr Bob, success","Dr Bob, failure","Dr Alice, success","Dr Alice, failure"],"views":[{"xaxis2.ticktext":["Heart surgery","Bandage removal","Both"]},{"xaxis2.title.text":"Share of heart surgeries [–]"}]}};
+var VERDICTS = {"same":"No reversal: pooling keeps the comparison of the groups.","mixed":"The groups disagree, so there is no comparison to reverse.","empty":"A group is empty for one class: no comparison there."}, COLS = 10, GAP = 2.5, ROWS_MIN = 10;
+var MORPH_MS = 900, PLAY_MS = 8000, SWEEP = [1, 99], POS = [0, 1, 2.25];
+var CLASS_N = 100;
+// The values of each story (weights, rates in %), from its defaults
+var vals = {};
+Object.keys(STORIES).forEach(function (d) {
+  vals[d] = {w: STORIES[d].w.slice(), r: STORIES[d].r.map(function (a) { return a.slice(); })};
+});
+var morph = null, playing = false, sweeping = false, last = null, rows = null;
+
+function rnd(x) { return Math.floor(x + 0.5); }
+function pct(v, d) { return v === null ? "–" : fmt(100 * v, d) + "%"; }
+// The counts: n[c][g] people of class c in group g (CLASS_N per class),
+// s[c][g] successes; the rates (from the counts, or the slider's for an
+// empty cell), the pooled rates
+function counts() {
+  var v = vals[state.dist], n = [], s = [];
+  for (var c = 0; c < 2; c++) {
+    var n1 = rnd(CLASS_N * v.w[c] / 100);
+    n.push([n1, CLASS_N - n1]);
+    s.push([rnd(v.r[c][0] * n1 / 100), rnd(v.r[c][1] * (CLASS_N - n1) / 100)]);
+  }
+  return {n: n, s: s};
+}
+function rate(K, c, g, strict) {
+  if (K.n[c][g]) { return K.s[c][g] / K.n[c][g]; }
+  return strict ? null : vals[state.dist].r[c][g] / 100;
+}
+function pooled(K, c) { return (K.s[c][0] + K.s[c][1]) / CLASS_N; }
+// The comparison of class 1 with class 2: in each group, pooled; "paradox"
+// if both groups agree and the pooled comparison has the other sign
+function verdict(K) {
+  var d = [0, 1].map(function (g) {
+    var a = rate(K, 0, g, true), b = rate(K, 1, g, true);
+    return a === null || b === null ? null : Math.sign(a - b);
+  });
+  var p = Math.sign(pooled(K, 0) - pooled(K, 1));
+  if (d[0] === null || d[1] === null) { return "empty"; }
+  if (d[0] !== d[1] || d[0] === 0) { return "mixed"; }
+  return p === -d[0] ? "paradox" : "same";
+}
+
+// The table of sliders: rates of each class (rows) in each group (columns),
+// and the weight of each class (last column)
+var table = document.createElement("div");
+table.className = "sm-table";
+header.querySelector(".anim-row").appendChild(table);
+var heads = [], rowLabels = [], sliders = [];
+function cell(cls) {
+  var el = document.createElement("div");
+  el.className = cls;
+  table.appendChild(el);
+  return el;
+}
+for (var h = 0; h < 4; h++) { heads.push(cell("sm-head")); }
+for (var c0 = 0; c0 < 2; c0++) {
+  rowLabels.push(cell("sm-row"));
+  for (var k0 = 0; k0 < 3; k0++) {
+    (function (c, k) {
+      var el = cell("sm-cell" + (k === 2 ? " sm-w" : "")), input = document.createElement("input");
+      var out = document.createElement("output");
+      input.type = "range";
+      input.min = 0;
+      input.max = 100;
+      input.step = 1;
+      el.appendChild(input);
+      el.appendChild(out);
+      var s = {input: input, out: out, c: c, k: k};
+      input.addEventListener("input", function () {
+        stop();
+        sweeping = false;
+        setVal(s, Number(input.value));
+        draw();
+      });
+      sliders.push(s);
+    })(c0, k0);
+  }
+}
+function getVal(s) { var v = vals[state.dist]; return s.k === 2 ? v.w[s.c] : v.r[s.c][s.k]; }
+function setVal(s, x) {
+  var v = vals[state.dist];
+  if (s.k === 2) { v.w[s.c] = x; } else { v.r[s.c][s.k] = x; }
+  s.input.value = x;
+  s.out.textContent = x + "%";
+}
+function showTable() {
+  var S = STORIES[state.dist];
+  heads.forEach(function (el, j) { el.innerHTML = S.table[j]; });
+  rowLabels.forEach(function (el, c) { el.innerHTML = S.classes[c]; });
+  sliders.forEach(function (s) { setVal(s, getVal(s)); });
+}
+var resetButton = header.querySelector(".anim-reset");
+resetButton.style.display = "";
+resetButton.addEventListener("click", function () {
+  var S = STORIES[state.dist];
+  vals[state.dist] = {w: S.w.slice(), r: S.r.map(function (a) { return a.slice(); })};
+  stop();
+  showTable();
+  draw();
+});
+
+// The grid: the start (block, row) of each cell (class c, group g) in a
+// grouping (0: by group, the classes one after the other in each; 1: by
+// class), each cell starting a row; the dots of each trace (class, yes or
+// no), successes first in each cell
+function cells(K, arr) {
+  var start = {}, used = 0;
+  for (var b = 0; b < 2; b++) {
+    var row = 0;
+    for (var j = 0; j < 2; j++) {
+      var c = arr === 0 ? j : b, g = arr === 0 ? b : j;
+      start[c + "" + g] = [b, row];
+      row += Math.ceil(K.n[c][g] / COLS);
+    }
+    used = Math.max(used, row);
+  }
+  return {start: start, rows: used};
+}
+function positions(K, arr) {
+  var L = cells(K, arr), out = {rows: L.rows};
+  for (var c = 0; c < 2; c++) {
+    [1, 0].forEach(function (yes) {
+      var xs = [], ys = [];
+      for (var g = 0; g < 2; g++) {
+        var st = L.start[c + "" + g], k0 = yes ? 0 : K.s[c][g], k1 = yes ? K.s[c][g] : K.n[c][g];
+        for (var k = k0; k < k1; k++) {
+          xs.push(st[0] * (COLS + GAP) + k % COLS);
+          ys.push(-(st[1] + Math.floor(k / COLS)));
+        }
+      }
+      out[c + "" + yes] = [xs, ys];
+    });
+  }
+  return out;
+}
+function ease(t) { return t < 0.5 ? 2 * t * t : 1 - 2 * (1 - t) * (1 - t); }
+// The dots (in a morph, between the two groupings), the titles of the
+// blocks, the rows shown
+function drawGrid(K) {
+  var P = positions(K, state.arrange), keys = ["01", "00", "11", "10"], x = [], y = [];
+  if (morph) {
+    var Q = positions(K, 1 - state.arrange), t = ease(morph.t);
+    keys.forEach(function (k) {
+      x.push(Q[k][0].map(function (v, i) { return v + (P[k][0][i] - v) * t; }));
+      y.push(Q[k][1].map(function (v, i) { return v + (P[k][1][i] - v) * t; }));
+    });
+  } else {
+    keys.forEach(function (k) { x.push(P[k][0]); y.push(P[k][1]); });
+  }
+  var S = STORIES[state.dist], titles = [];
+  for (var b = 0; b < 2; b++) {
+    if (state.arrange === 0) {
+      titles.push("<b>" + S.groups[b] + "</b> (" + (K.n[0][b] + K.n[1][b]) + ")<br>" +
+        K.n[0][b] + " " + S.c_short[0] + " · " + K.n[1][b] + " " + S.c_short[1]);
+    } else {
+      titles.push("<b>" + S.classes[b] + "</b> (" + CLASS_N + ")<br>" +
+        K.n[b][0] + " " + S.g_short[0] + " · " + K.n[b][1] + " " + S.g_short[1]);
+    }
+  }
+  Plotly.restyle(gd, {x: x.concat([[4.5, 4.5 + COLS + GAP]]), y: y.concat([[0.8, 0.8]]),
+    text: [undefined, undefined, undefined, undefined, titles]},
+    [TR.d01, TR.d00, TR.d11, TR.d10, TR.titles]);
+  var need = Math.max(ROWS_MIN, positions(K, 0).rows, positions(K, 1).rows);
+  if (rows !== need) {
+    rows = need;
+    Plotly.relayout(gd, {"yaxis.range": [-need + 0.3, 2.9]});
+  }
+}
+// The right panel: the rates (each group, pooled; the segment between the
+// classes, orange when the pooled one reverses the groups), or the weights
+// (each class's segment from its rate in group 2, at 0, to group 1, at 1;
+// its pooled rate at its weight)
+function drawView(K, paradox) {
+  var S = STORIES[state.dist], r = [0, 1].map(function (c) {
+    return [rate(K, c, 0, true), rate(K, c, 1, true), pooled(K, c)];
+  });
+  if (state.view === 0) {
+    var label = function (v) { return v === null ? "" : pct(v, 1); };
+    Plotly.restyle(gd, {
+      x: [[POS[0], POS[0], null, POS[1], POS[1]], [POS[2], POS[2]], POS, POS],
+      y: [[r[0][0], r[1][0], null, r[0][1], r[1][1]], [r[0][2], r[1][2]], r[0], r[1]],
+      text: [undefined, undefined, r[0].map(label), r[1].map(label)],
+      "line.color": [undefined, paradox ? "#ff7f0e" : "#7f7f7f", undefined, undefined]
+    }, [TR.segs, TR.segPool, TR.pts1, TR.pts2]);
+  } else {
+    var w = [0, 1].map(function (c) { return K.n[c][0] / CLASS_N; });
+    var p = [pooled(K, 0), pooled(K, 1)];
+    Plotly.restyle(gd, {
+      x: [[0, 1], [0, 1], [w[0], w[0], null, w[1], w[1]], [w[0]], [w[1]]],
+      y: [[rate(K, 0, 1), rate(K, 0, 0)], [rate(K, 1, 1), rate(K, 1, 0)],
+        [-0.1, p[0], null, -0.1, p[1]], [p[0]], [p[1]]],
+      text: [undefined, undefined, undefined, [S.c_short[0] + ": " + pct(p[0], 1)],
+        [S.c_short[1] + ": " + pct(p[1], 1)]]
+    }, [TR.seg1, TR.seg2, TR.wguides, TR.pool1, TR.pool2]);
+  }
+}
+// The lines: the three comparisons, the LOTP with the numbers, the verdict
+function stats(K, v) {
+  var S = STORIES[state.dist], E = S.events, cs = S.c_short;
+  var cmp = function (a, b) { return a === null || b === null ? "?" : a < b ? "<" : a > b ? ">" : "="; };
+  var parts = [0, 1].map(function (g) {
+    var a = rate(K, 0, g, true), b = rate(K, 1, g, true);
+    return S.groups[g] + ": " + cs[0] + " " + pct(a, 1) + " " + cmp(a, b) + " " + cs[1] + " " +
+      pct(b, 1);
+  });
+  var p = [pooled(K, 0), pooled(K, 1)];
+  parts.push(S.pooled.toLowerCase() + ": " + cs[0] + " <b>" + pct(p[0], 1) + "</b> " +
+    cmp(p[0], p[1]) + " " + cs[1] + " <b>" + pct(p[1], 1) + "</b>");
+  var lotp = [0, 1].map(function (c) {
+    var w = K.n[c][0] / CLASS_N, x = c ? E.nX : E.X;
+    return "<i>P</i>(" + E.Y + " | " + x + ") = " + fmt(rate(K, c, 0), 3) + " × " + fmt(w, 2) +
+      " + " + fmt(rate(K, c, 1), 3) + " × " + fmt(1 - w, 2) + " = " + fmt(p[c], 3);
+  });
+  var word = v === "paradox"
+    ? '<b class="anim-ref">Simpson\'s paradox</b>: ' + S.paradox + "."
+    : VERDICTS[v];
+  readout.innerHTML = "<span>" + parts.join("; ") + "</span><span>" + lotp.join("; ") +
+    "</span><span>" + word + "</span>";
+}
+function draw() {
+  var K = counts(), v = verdict(K);
+  drawGrid(K);
+  drawView(K, v === "paradox");
+  stats(K, v);
+}
+function redraw() { draw(); }
+
+// View of the right panel (state.view: 0, rates; 1, weights): its traces
+// (META: the view of each, null for both panels), titles, axes
+function show() {
+  var vis = META.map(function (m) { return m === null || m === state.view; });
+  Plotly.restyle(gd, {visible: vis}, META.map(function (m, i) { return i; }));
+  Plotly.relayout(gd, Object.assign({}, VIEWS[state.view], STORIES[state.dist].views[state.view]));
+}
+toggle(footer.querySelectorAll(".anim-view button"), state.view, function (v) {
+  state.view = v;
+  show();
+  draw();
+});
+// Grouping of the dots (state.arrange: 0, by group; 1, by class): the dots
+// move in MORPH_MS
+var arrangeButtons = footer.querySelectorAll(".anim-arrange button");
+toggle(arrangeButtons, state.arrange, function (a) {
+  state.arrange = a;
+  morph = {t: 0, start: null};
+  requestAnimationFrame(morphFrame);
+});
+function morphFrame(now) {
+  if (!morph) { return; }
+  if (morph.start === null) { morph.start = now; }
+  morph.t = Math.min(1, (now - morph.start) / MORPH_MS);
+  var done = morph.t >= 1;
+  if (done) { morph = null; }
+  drawGrid(counts());
+  if (!done) { requestAnimationFrame(morphFrame); }
+}
+// A story: its table, names, colors, groupings, note
+function selectLaw(d) {
+  stop();
+  morph = null;
+  showLaw(d);
+  var S = STORIES[d];
+  showTable();
+  arrangeButtons.forEach(function (b, j) { b.innerHTML = S.arrange[j]; });
+  footer.querySelector(".anim-note").innerHTML = S.note;
+  // (two calls: restyle cycles a shorter array over the traces)
+  var dotColors = [S.colors[0], S.colors[1], S.colors[0], S.colors[1]];
+  Plotly.restyle(gd, {name: S.dotNames, "marker.color": dotColors, "marker.line.color": dotColors},
+    [TR.d01, TR.d00, TR.d11, TR.d10]);
+  Plotly.restyle(gd, {name: [S.classes[0], S.classes[1], S.classes[0], S.classes[1]]},
+    [TR.pts1, TR.pts2, TR.seg1, TR.seg2]);
+  show();
+  draw();
+}
+function placeAll() {}
+
+// Play: the weight of class 1 swept over SWEEP in PLAY_MS; pause stops it,
+// play resumes it (a slider ends the sweep, a new play starts it again)
+var wSlider = sliders[2];
+function stop() {
+  playing = false;
+  last = null;
+}
+function frame(now) {
+  if (!playing) { return; }
+  if (last !== null) {
+    var v = Math.min(SWEEP[1], getVal(wSlider) + (now - last) * (SWEEP[1] - SWEEP[0]) / PLAY_MS);
+    vals[state.dist].w[0] = v;
+    var shown = Math.round(v);
+    wSlider.input.value = shown;
+    wSlider.out.textContent = shown + "%";
+    draw();
+    if (v >= SWEEP[1]) { stop(); sweeping = false; return; }
+  }
+  last = now;
+  requestAnimationFrame(frame);
+}
+function play() {
+  if (playing) { return; }
+  if (!sweeping) { setVal(wSlider, SWEEP[0]); sweeping = true; }
+  playing = true;
+  last = null;
+  requestAnimationFrame(frame);
+}
+footer.querySelector(".anim-play").addEventListener("click", play);
+footer.querySelector(".anim-pause").addEventListener("click", function () {
+  stop();
+  draw();
+});
+// Space plays or pauses (not when a list or button has the focus: it acts on
+// it)
+document.addEventListener("keydown", function (e) {
+  var tag = (e.target.tagName || "").toLowerCase();
+  if (e.code !== "Space" || tag === "select" || tag === "button" || tag === "input") {
+    return;
+  }
+  e.preventDefault();
+  if (playing) { stop(); } else { play(); }
+});
+
+// Start: the layout (the story of the URL hash)
+start();
+
+                        })                };            </script>        </div>
+</body>
+</html>

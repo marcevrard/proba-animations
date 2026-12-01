@@ -36,6 +36,21 @@ The site follows the course, Modules 1 to 5.
   A curve shows how $P(D \mid T)$ falls as the disease gets rarer.
   The counts can be expected values or random counts, and retesting the positives updates the prior with Bayes' theorem.
 
+- **[The gambler's ruin](https://marcevrard.github.io/proba-animations/module2/gamblers-ruin/gamblers-ruin.html)**
+
+  This page plays a gambler against the bank, 1 € at a time, until one of them is broke.
+  The bets are on red at the roulette ($p = 18/37$) or on a coin whose $p$ is set by a slider, and sliders set the money of each side.
+  A walk shows each game, and a curve gives the probability that the gambler breaks the bank, against their money or against $p$.
+  A slight disadvantage adds up: at $p = 0.49$, with 100 € on each side, the gambler is ruined 98.2% of the time.
+
+- **[Simpson's paradox](https://marcevrard.github.io/proba-animations/module2/simpson/simpson.html)**
+
+  This page shows how a trend in every group can reverse when the groups are pooled.
+  Two stories share one model: red and blue states, and two doctors with easy and hard operations.
+  Sliders set the rates of each group and how the cases are spread between the two classes.
+  Dots group the cases by group or by class, and the rates, or a Baker–Kramer plot of the weights, show when the pooled comparison reverses.
+  The law of total probability explains it: the pooled rate weighs each class by its share.
+
 ### Module 3: Discrete random variables
 
 - **[Capture–recapture: how many bugs are left?](https://marcevrard.github.io/proba-animations/module3/bugs/bugs.html)**
@@ -113,6 +128,22 @@ The site follows the course, Modules 1 to 5.
   A toggle standardizes it, $\sqrt{n}(\bar X_n - \mu)/\sigma$, on fixed axes under $\mathcal{N}(0, 1)$.
   The page gives the largest gap between their CDFs, which falls as $n$ grows.
 
+- **[The St. Petersburg paradox](https://marcevrard.github.io/proba-animations/module5/st-petersburg/st-petersburg.html)**
+
+  This page flips a coin until heads: after $N$ flips, the game pays $2^N$ €, so its expectation is infinite.
+  The mean gain over $n$ games keeps growing, roughly like $\log_2 n$, instead of settling.
+  One view shows the contribution of each length to the expectation, 1 € each.
+  The other caps the bank: with $2^{20}$ €, the game is worth only 21 €.
+
+- **[The post office problem](https://marcevrard.github.io/proba-animations/module5/post-office/post-office.html)**
+
+  Bob and Claire are at the two counters, and Alice is next: how likely is she to leave last?
+  With exponential services, the memoryless property gives exactly 1/2.
+  With dice, each service ends when the dice meet a rule (two 6s, a double, an even total…), so it is memoryless too.
+  One pair of dice for the office, given to a counter at random, gives 1/2 again.
+  If the pair alternates between the counters, or with a pair per counter, the answer moves away from 1/2.
+  A Weibull law, which is not memoryless, moves it too.
+
 ## Using the pages
 
 - In the birthday page, drag $n$ along the axis or press play, and draw a new class.
@@ -120,6 +151,11 @@ The site follows the course, Modules 1 to 5.
 - In the Secret Santa page, drag $n$ along the axis, press play to watch the draws, or add 1,000 draws at once.
 
 - In the screening page, move the sliders, choose the population size, and retest the positives.
+
+- In the gambler's ruin page, choose the game, move the sliders, and press play.
+
+- In the Simpson's paradox page, choose the story, move the sliders, and group the dots by group or by class.
+  Press play to sweep the weights.
 
 - In the bugs page, move the sliders, press play to watch a test campaign, or draw a new one.
 
@@ -136,6 +172,11 @@ The site follows the course, Modules 1 to 5.
 - In the law of large numbers page, drag $n$ along the axis or press play, and choose $\varepsilon$.
 
 - In the central limit theorem page, move the slider for $n$ or press play.
+
+- In the St. Petersburg page, press play or play many games at once, and cap the bank with the slider.
+
+- In the post office page, choose continuous time or dice, a law or a rule, and how the dice are handed out.
+  Press play, step through a visit, or add 1,000 visits at once.
 
 - The pages work offline.
   Download or clone the repo and open `index.html` in a browser.
