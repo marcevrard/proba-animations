@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Module 5: Expectation and limit theorems</title>
+  <!-- Page of Module 5 (ch5), maintained by hand: one section per animation
+       folder of module5/. The site's home is ../index.html. -->
+  <style>
+    body {max-width: 680px; margin: 48px auto; padding: 0 20px;
+      font-family: Latin Modern Sans, CMU Sans Serif, Helvetica Neue, Arial, sans-serif;
+      color: #242424; line-height: 1.5;}
+    h1 {font-size: 28px; font-weight: normal; margin-bottom: 4px;}
+    h2 {font-size: 22px; font-weight: normal; margin: 36px 0 4px;}
+    .lead {color: #555; margin-top: 0;}
+    a.card {display: block; margin: 18px 0; padding: 16px 20px;
+      border: 1px solid #ddd; border-left: 6px solid #1f77b4;
+      border-radius: 8px; color: inherit; text-decoration: none;}
+    a.card:hover {background: #f6f9fc;}
+    a.card strong {font-size: 19px; font-weight: normal; color: #1f77b4;}
+    a.card span {display: block; color: #555;}
+    .back {font-size: 15px; color: #1f77b4; text-decoration: none;}
+    .back:hover {text-decoration: underline;}
+  </style>
+</head>
+<body>
+  <a class="back" href="../index.html">← All modules</a>
+  <h1>Module 5: Expectation and limit theorems</h1>
+  <p class="lead">Pick a law, drag <i>n</i> or press play; each animation has
+  its own options.</p>
+
+  <section>
+    <h2>The law of large numbers</h2>
+    <a class="card" href="lln/lln.html">
+      <strong>The running mean settles on <i>μ</i></strong>
+      <span>Coin flips, die rolls or exponential waits: the mean
+      <i>X̄</i><sub><i>n</i></sub> of <i>n</i> draws wanders, then settles on
+      the expectation <i>μ</i>, inside a band that shrinks like
+      1/√<i>n</i>. Over 2,000 series, watch the spread of
+      <i>X̄</i><sub><i>n</i></sub> narrow, and the share of series farther
+      than <i>ε</i> from <i>μ</i> fall under Chebyshev's bound: the weak law
+      of large numbers.</span>
+    </a>
+  </section>
+
+  <section>
+    <h2>The central limit theorem</h2>
+    <a class="card" href="clt/clt.html">
+      <strong>Any law, averaged, becomes normal</strong>
+      <span>Start from a skewed binomial, a Poisson, an exponential or a
+      uniform law, and average <i>n</i> draws: the histogram of
+      <i>X̄</i><sub><i>n</i></sub> turns into the bell of
+      N(<i>μ</i>, <i>σ</i>²/<i>n</i>). Standardized,
+      √<i>n</i>(<i>X̄</i><sub><i>n</i></sub> − <i>μ</i>)/<i>σ</i> meets
+      N(0, 1), and the page measures how close it gets as <i>n</i>
+      grows.</span>
+    </a>
+  </section>
+</body>
+</html>

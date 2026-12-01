@@ -95,6 +95,24 @@ The site follows the course, Modules 1 to 5.
   As the number grows, the mean wait against $s$ flattens to $1/\lambda$.
   The pavement shows every tile up to $40 \times 40$, and a $40 \times 40$ part beyond.
 
+### Module 5: Expectation and limit theorems
+
+- **[The law of large numbers](https://marcevrard.github.io/proba-animations/module5/lln/lln.html)**
+
+  This page shows the running mean $\bar X_n$ of $n$ draws settle on the expectation $\mu$.
+  The draws are coin flips, die rolls, or exponential waits, and sliders set $p$ or $\lambda$.
+  A few series wander inside the band $\mu \pm 2\sigma/\sqrt{n}$, which shrinks as $n$ grows.
+  Over 2,000 series, one view shows the histogram of $\bar X_n$ narrow around $\mu$.
+  The other plots the share of series farther than $\varepsilon$ from $\mu$ against $n$, under Chebyshev's bound $\sigma^2/(n\varepsilon^2)$: the weak law of large numbers.
+
+- **[The central limit theorem](https://marcevrard.github.io/proba-animations/module5/clt/clt.html)**
+
+  This page shows that the mean of $n$ draws becomes normal, whatever the law of the draws.
+  It starts from a skewed binomial, a Poisson, an exponential, or a uniform law.
+  The histogram of 20,000 means $\bar X_n$ turns into the bell of $\mathcal{N}(\mu, \sigma^2/n)$ as $n$ grows.
+  A toggle standardizes it, $\sqrt{n}(\bar X_n - \mu)/\sigma$, on fixed axes under $\mathcal{N}(0, 1)$.
+  The page gives the largest gap between their CDFs, which falls as $n$ grows.
+
 ## Using the pages
 
 - In the birthday page, drag $n$ along the axis or press play, and draw a new class.
@@ -114,6 +132,10 @@ The site follows the course, Modules 1 to 5.
 
 - In the raindrops page, move the slider for $s$ and choose the number of tiles.
   Press play to watch the shower in real time, or draw a new one.
+
+- In the law of large numbers page, drag $n$ along the axis or press play, and choose $\varepsilon$.
+
+- In the central limit theorem page, move the slider for $n$ or press play.
 
 - The pages work offline.
   Download or clone the repo and open `index.html` in a browser.

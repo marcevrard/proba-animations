@@ -1,0 +1,498 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The central limit theorem</title>
+    <style>html, body {height: 100%;}</style>
+</head>
+<body>
+    <div style="height:534px; width:736px;">                        <script>window.PlotlyConfig = {MathJaxConfig: 'local'};</script>
+        <script charset="utf-8" src="../../plotly.min.js"></script>                <div id="clt" class="plotly-graph-div" style="height:100%; width:100%;"></div>            <script>                window.PLOTLYENV=window.PLOTLYENV || {};                                if (document.getElementById("clt")) {                    Plotly.newPlot(                        "clt",                        [{"hoverinfo":"skip","marker":{"color":"#1f77b4"},"width":0.6,"x":[],"y":[],"type":"bar","xaxis":"x","yaxis":"y"},{"fill":"tozeroy","fillcolor":"rgba(31, 119, 180, 0.15)","hoverinfo":"skip","line":{"color":"#1f77b4","width":2.2},"mode":"lines","x":[],"y":[],"type":"scatter","xaxis":"x","yaxis":"y"},{"hoverinfo":"skip","line":{"color":"#7f7f7f","dash":"dash","width":1.5},"mode":"lines","x":[],"y":[],"type":"scatter","xaxis":"x","yaxis":"y"},{"hoverinfo":"skip","marker":{"color":"#1f77b4","opacity":0.6},"x":[],"y":[],"type":"bar","xaxis":"x2","yaxis":"y2"},{"hoverinfo":"skip","line":{"color":"#ff7f0e","width":2.4},"mode":"lines","x":[],"y":[],"type":"scatter","xaxis":"x2","yaxis":"y2"}],                        {"template":{"data":{"barpolar":[{"marker":{"line":{"color":"white","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"barpolar"}],"bar":[{"error_x":{"color":"rgb(36,36,36)"},"error_y":{"color":"rgb(36,36,36)"},"marker":{"line":{"color":"white","width":0.5},"pattern":{"fillmode":"overlay","size":10,"solidity":0.2}},"type":"bar"}],"carpet":[{"aaxis":{"endlinecolor":"rgb(36,36,36)","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"rgb(36,36,36)"},"baxis":{"endlinecolor":"rgb(36,36,36)","gridcolor":"white","linecolor":"white","minorgridcolor":"white","startlinecolor":"rgb(36,36,36)"},"type":"carpet"}],"choropleth":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"type":"choropleth"}],"contourcarpet":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"type":"contourcarpet"}],"contour":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"colorscale":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"type":"contour"}],"heatmap":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"colorscale":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"type":"heatmap"}],"histogram2dcontour":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"colorscale":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"type":"histogram2dcontour"}],"histogram2d":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"colorscale":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"type":"histogram2d"}],"histogram":[{"marker":{"line":{"color":"white","width":0.6}},"type":"histogram"}],"mesh3d":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"type":"mesh3d"}],"parcoords":[{"line":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"parcoords"}],"pie":[{"automargin":true,"type":"pie"}],"scatter3d":[{"line":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scatter3d"}],"scattercarpet":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scattercarpet"}],"scattergeo":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scattergeo"}],"scattergl":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scattergl"}],"scattermap":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scattermap"}],"scatterpolargl":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scatterpolargl"}],"scatterpolar":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scatterpolar"}],"scatter":[{"fillpattern":{"fillmode":"overlay","size":10,"solidity":0.2},"type":"scatter"}],"scatterternary":[{"marker":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"type":"scatterternary"}],"surface":[{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"},"colorscale":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"type":"surface"}],"table":[{"cells":{"fill":{"color":"rgb(237,237,237)"},"line":{"color":"white"}},"header":{"fill":{"color":"rgb(217,217,217)"},"line":{"color":"white"}},"type":"table"}]},"layout":{"annotationdefaults":{"arrowhead":0,"arrowwidth":1},"autotypenumbers":"strict","coloraxis":{"colorbar":{"outlinewidth":1,"tickcolor":"rgb(36,36,36)","ticks":"outside"}},"colorscale":{"diverging":[[0.0,"rgb(103,0,31)"],[0.1,"rgb(178,24,43)"],[0.2,"rgb(214,96,77)"],[0.3,"rgb(244,165,130)"],[0.4,"rgb(253,219,199)"],[0.5,"rgb(247,247,247)"],[0.6,"rgb(209,229,240)"],[0.7,"rgb(146,197,222)"],[0.8,"rgb(67,147,195)"],[0.9,"rgb(33,102,172)"],[1.0,"rgb(5,48,97)"]],"sequential":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]],"sequentialminus":[[0.0,"#440154"],[0.1111111111111111,"#482878"],[0.2222222222222222,"#3e4989"],[0.3333333333333333,"#31688e"],[0.4444444444444444,"#26828e"],[0.5555555555555556,"#1f9e89"],[0.6666666666666666,"#35b779"],[0.7777777777777778,"#6ece58"],[0.8888888888888888,"#b5de2b"],[1.0,"#fde725"]]},"colorway":["#1F77B4","#FF7F0E","#2CA02C","#D62728","#9467BD","#8C564B","#E377C2","#7F7F7F","#BCBD22","#17BECF"],"font":{"color":"rgb(36,36,36)"},"geo":{"bgcolor":"white","lakecolor":"white","landcolor":"white","showlakes":true,"showland":true,"subunitcolor":"white"},"hoverlabel":{"align":"left"},"hovermode":"closest","paper_bgcolor":"white","plot_bgcolor":"white","polar":{"angularaxis":{"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside"},"bgcolor":"white","radialaxis":{"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside"}},"scene":{"xaxis":{"backgroundcolor":"white","gridcolor":"rgb(232,232,232)","gridwidth":2,"linecolor":"rgb(36,36,36)","showbackground":true,"showgrid":false,"showline":true,"ticks":"outside","zeroline":false,"zerolinecolor":"rgb(36,36,36)"},"yaxis":{"backgroundcolor":"white","gridcolor":"rgb(232,232,232)","gridwidth":2,"linecolor":"rgb(36,36,36)","showbackground":true,"showgrid":false,"showline":true,"ticks":"outside","zeroline":false,"zerolinecolor":"rgb(36,36,36)"},"zaxis":{"backgroundcolor":"white","gridcolor":"rgb(232,232,232)","gridwidth":2,"linecolor":"rgb(36,36,36)","showbackground":true,"showgrid":false,"showline":true,"ticks":"outside","zeroline":false,"zerolinecolor":"rgb(36,36,36)"}},"shapedefaults":{"fillcolor":"black","line":{"width":0},"opacity":0.3},"ternary":{"aaxis":{"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside"},"baxis":{"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside"},"bgcolor":"white","caxis":{"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside"}},"title":{"x":0.05},"xaxis":{"automargin":true,"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside","title":{"standoff":15},"zeroline":false,"zerolinecolor":"rgb(36,36,36)"},"yaxis":{"automargin":true,"gridcolor":"rgb(232,232,232)","linecolor":"rgb(36,36,36)","showgrid":false,"showline":true,"ticks":"outside","title":{"standoff":15},"zeroline":false,"zerolinecolor":"rgb(36,36,36)"}}},"xaxis":{"anchor":"y","domain":[0.0,0.4339622641509434],"fixedrange":true,"mirror":true,"showline":true,"ticks":"outside","showgrid":true,"gridcolor":"#ececec","gridwidth":1,"zeroline":false,"tickmode":"linear","tick0":0,"title":{"text":"\u003ci\u003ex\u003c\u002fi\u003e [successes]","standoff":6},"range":[3.5,10.5],"dtick":1},"yaxis":{"anchor":"x","domain":[0.0,1.0],"fixedrange":true,"mirror":true,"showline":true,"ticks":"outside","showgrid":true,"gridcolor":"#ececec","gridwidth":1,"zeroline":false,"tickmode":"linear","tick0":0,"range":[0,0.45],"dtick":0.1},"xaxis2":{"anchor":"y2","domain":[0.5660377358490566,1.0],"fixedrange":true,"mirror":true,"showline":true,"ticks":"outside","showgrid":true,"gridcolor":"#ececec","gridwidth":1,"zeroline":false,"tickmode":"linear","tick0":0,"title":{"text":"\u003ci\u003eX\u0304\u003c\u002fi\u003e\u003csub\u003e\u003ci\u003en\u003c\u002fi\u003e\u003c\u002fsub\u003e [successes]","standoff":6},"range":[3.5,10.5],"dtick":1},"yaxis2":{"anchor":"x2","domain":[0.0,1.0],"fixedrange":true,"mirror":true,"showline":true,"ticks":"outside","showgrid":true,"gridcolor":"#ececec","gridwidth":1,"zeroline":false,"tickmode":"linear","tick0":0,"range":[0,1],"dtick":0.2},"annotations":[{"font":{"size":16},"showarrow":false,"text":"The law of \u003ci\u003eX\u003c\u002fi\u003e\u003csub\u003e\u003ci\u003ej\u003c\u002fi\u003e\u003c\u002fsub\u003e (n = 1)","x":0.2169811320754717,"xanchor":"center","xref":"paper","y":1.0,"yanchor":"bottom","yref":"paper"},{"font":{"size":16},"showarrow":false,"text":"\u003ci\u003eX\u0304\u003c\u002fi\u003e\u003csub\u003e\u003ci\u003en\u003c\u002fi\u003e\u003c\u002fsub\u003e, \u003ci\u003en\u003c\u002fi\u003e = 5, and N(\u003ci\u003e\u03bc\u003c\u002fi\u003e, \u003ci\u003e\u03c3\u003c\u002fi\u003e\u00b2\u002f\u003ci\u003en\u003c\u002fi\u003e)","x":0.7830188679245282,"xanchor":"center","xref":"paper","y":1.0,"yanchor":"bottom","yref":"paper"},{"align":"center","font":{"size":12},"showarrow":false,"text":"\u003ci\u003ep\u003c\u002fi\u003e\u003csub\u003e\u003ci\u003eX\u003c\u002fi\u003e\u003c\u002fsub\u003e(\u003ci\u003ex\u003c\u002fi\u003e)","width":42,"x":0.0,"xanchor":"right","xref":"paper","xshift":-29,"y":0.5,"yanchor":"bottom","yref":"paper","yshift":3.0},{"align":"center","font":{"size":12},"showarrow":false,"text":"[\u2013]","width":42,"x":0.0,"xanchor":"right","xref":"paper","xshift":-29,"y":0.5,"yanchor":"top","yref":"paper","yshift":-3.0},{"align":"center","font":{"size":12},"showarrow":false,"text":"Density","width":42,"x":0.5660377358490566,"xanchor":"right","xref":"paper","xshift":-29,"y":0.5,"yanchor":"bottom","yref":"paper","yshift":3.0},{"align":"center","font":{"size":12},"showarrow":false,"text":"[successes\u003csup\u003e\u22121\u003c\u002fsup\u003e]","width":42,"x":0.5660377358490566,"xanchor":"right","xref":"paper","xshift":-29,"y":0.5,"yanchor":"top","yref":"paper","yshift":-3.0}],"bargap":0,"margin":{"l":76,"r":24,"b":84,"t":210},"font":{"family":"Latin Modern Sans, CMU Sans Serif, Helvetica Neue, Arial, sans-serif","size":12},"title":{"subtitle":{"text":"Whatever the law of the \u003ci\u003eX\u003c\u002fi\u003e\u003csub\u003e\u003ci\u003ej\u003c\u002fi\u003e\u003c\u002fsub\u003e, the mean \u003ci\u003eX\u0304\u003c\u002fi\u003e\u003csub\u003e\u003ci\u003en\u003c\u002fi\u003e\u003c\u002fsub\u003e of \u003ci\u003en\u003c\u002fi\u003e of them becomes normal: \u003ci\u003eX\u0304\u003c\u002fi\u003e\u003csub\u003e\u003ci\u003en\u003c\u002fi\u003e\u003c\u002fsub\u003e \u2248 N(\u003ci\u003e\u03bc\u003c\u002fi\u003e, \u003ci\u003e\u03c3\u003c\u002fi\u003e\u00b2\u002f\u003ci\u003en\u003c\u002fi\u003e)"},"text":"The central limit theorem","x":0.02,"yref":"container","y":0.9700374531835206,"yanchor":"top"},"width":736,"height":534,"showlegend":false,"hovermode":false},                        {"displayModeBar": false, "responsive": true}                    ).then(function(){
+                            
+var gd = document.getElementById("clt");
+var LAWS = {"bin":{"order":null,"axes":[{}],"formulas":"<span><i>μ</i> = 9, <i>σ</i>² = 0.9</span><span><i>X̄</i><sub><i>n</i></sub> ≈ N(<i>μ</i>, <i>σ</i>²/<i>n</i>)</span><span><i>Z</i><sub><i>n</i></sub> = √<i>n</i> (<i>X̄</i><sub><i>n</i></sub> − <i>μ</i>)/<i>σ</i> → N(0, 1)</span>"},"pois":{"order":null,"axes":[{}],"formulas":"<span><i>μ</i> = 2, <i>σ</i>² = 2</span><span><i>X̄</i><sub><i>n</i></sub> ≈ N(<i>μ</i>, <i>σ</i>²/<i>n</i>)</span><span><i>Z</i><sub><i>n</i></sub> = √<i>n</i> (<i>X̄</i><sub><i>n</i></sub> − <i>μ</i>)/<i>σ</i> → N(0, 1)</span>"},"exp":{"order":null,"axes":[{}],"formulas":"<span><i>μ</i> = 3, <i>σ</i>² = 9</span><span><i>X̄</i><sub><i>n</i></sub> ≈ N(<i>μ</i>, <i>σ</i>²/<i>n</i>)</span><span><i>Z</i><sub><i>n</i></sub> = √<i>n</i> (<i>X̄</i><sub><i>n</i></sub> − <i>μ</i>)/<i>σ</i> → N(0, 1)</span>"},"unif":{"order":null,"axes":[{}],"formulas":"<span><i>μ</i> = 1/2, <i>σ</i>² = 1/12</span><span><i>X̄</i><sub><i>n</i></sub> ≈ N(<i>μ</i>, <i>σ</i>²/<i>n</i>)</span><span><i>Z</i><sub><i>n</i></sub> = √<i>n</i> (<i>X̄</i><sub><i>n</i></sub> − <i>μ</i>)/<i>σ</i> → N(0, 1)</span>"}}, LAYOUTS = {"wide":{"width":736,"height":534,"relayout":{"annotations[0].x":0.2169811320754717,"annotations[1].x":0.7830188679245282,"annotations[1].y":1.0,"annotations[2].y":0.5,"annotations[3].y":0.5,"annotations[4].x":0.5660377358490566,"annotations[4].y":0.5,"annotations[5].x":0.5660377358490566,"annotations[5].y":0.5,"height":534,"margin.b":84,"margin.t":210,"title.subtitle.text":"Whatever the law of the <i>X</i><sub><i>j</i></sub>, the mean <i>X̄</i><sub><i>n</i></sub> of <i>n</i> of them becomes normal: <i>X̄</i><sub><i>n</i></sub> ≈ N(<i>μ</i>, <i>σ</i>²/<i>n</i>)","title.y":0.9700374531835206,"width":736,"xaxis.domain":[0.0,0.4339622641509434],"xaxis2.domain":[0.5660377358490566,1.0],"yaxis.domain":[0.0,1.0],"yaxis2.domain":[0.0,1.0]},"header":"left:76px;top:80px;width:644px","footer":"left:0px;top:498px;width:736px","tracks":{}},"tall":{"width":432,"height":916,"relayout":{"annotations[0].x":0.5,"annotations[1].x":0.5,"annotations[1].y":0.4230769230769231,"annotations[2].y":0.7884615384615384,"annotations[3].y":0.7884615384615384,"annotations[4].x":0.0,"annotations[4].y":0.21153846153846154,"annotations[5].x":0.0,"annotations[5].y":0.21153846153846154,"height":916,"margin.b":116,"margin.t":280,"title.subtitle.text":"Whatever the law of the <i>X</i><sub><i>j</i></sub>, the mean <i>X̄</i><sub><i>n</i></sub> of <i>n</i> of them<br>becomes normal: <i>X̄</i><sub><i>n</i></sub> ≈ N(<i>μ</i>, <i>σ</i>²/<i>n</i>)","title.y":0.982532751091703,"width":432,"xaxis.domain":[0.0,1.0],"xaxis2.domain":[0.0,1.0],"yaxis.domain":[0.5769230769230769,1.0],"yaxis2.domain":[0.0,0.4230769230769231]},"header":"left:16px;top:96px;width:400px","footer":"left:0px;top:848px;width:432px","tracks":{}}}, UNIT_TITLES = {};
+var TRACK_PAD = 10;
+var state = {"dist": "bin", "layout": null, "zoom": 0, "ni": 3, "view": 0, "params": {"bin": {}, "pois": {}, "exp": {}, "unif": {}}}, tracks = [];
+
+function clamp(lo, hi) {
+  return function (v) { return Math.min(Math.max(v, lo), hi); };
+}
+// A number with d decimals, with a minus sign (and no "-0")
+function fmt(v, d) {
+  var s = v.toFixed(d);
+  if (Number(s) === 0) { s = (0).toFixed(d); }
+  return s.replace("-", "−");
+}
+// Buttons of a toggle (one pressed, by value), calling onchange(value)
+function toggle(buttons, value, onchange) {
+  buttons.forEach(function (btn) {
+    btn.setAttribute("aria-pressed", Number(btn.value) === value);
+    btn.addEventListener("click", function () {
+      if (btn.getAttribute("aria-pressed") === "true") { return; }
+      buttons.forEach(function (b) { b.setAttribute("aria-pressed", b === btn); });
+      onchange(Number(btn.value));
+    });
+  });
+}
+
+var style = document.createElement("style");
+style.textContent = "\n.anim-header, .anim-track, .anim-footer {position: absolute; z-index: 10;\n  box-sizing: border-box; font-family: Latin Modern Sans, CMU Sans Serif, Helvetica Neue, Arial, sans-serif; color: #242424;}\n.anim-header {display: flex; flex-direction: column; gap: 8px; font-size: 12px;\n  line-height: 1.35;}\n.anim-header sub, .anim-header sup {line-height: 0;}\n.anim-row {display: flex; align-items: center; gap: 18px; white-space: nowrap;}\n.anim-select {height: 26px; padding: 0 8px; font: inherit;\n  border: 1px solid #b8b8b8; border-radius: 6px; background: white;\n  color: inherit; cursor: pointer;}\n.anim-dist, .anim-unit, .anim-param {display: flex; align-items: center; gap: 8px;}\n.anim-dist select {width: 108px;}\n.anim-unit select {width: 60px;}\n.anim-group {display: flex; gap: 18px;}\n.anim-group[hidden] {display: none;}\n.anim-params {display: flex; align-items: center; gap: 10px;}\n.anim-param input {width: 68px; margin: 0; accent-color: #1f77b4; cursor: pointer;}\n.anim-param output {min-width: 46px;}\n.anim-reset, .anim-btn {flex: none; width: 24px; height: 24px; border: none;\n  border-radius: 50%; padding: 0; display: flex; align-items: center;\n  justify-content: center; background: #1f77b4; color: white;\n  font-family: sans-serif; font-size: 15px; cursor: pointer;\n  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);}\n.anim-reset:hover, .anim-btn:hover {filter: brightness(0.88);}\n.anim-reset:active, .anim-btn:active {filter: brightness(0.75);}\n.anim-formulas, .anim-readout {display: flex; flex-wrap: wrap; column-gap: 18px;\n  row-gap: 2px; white-space: nowrap;}\n.anim-readout {column-gap: 5px;}\n.anim-readout b {color: #ff7f0e;}\n.tall .anim-row {flex-wrap: wrap; row-gap: 8px;}\n.tall .anim-params {order: 1; flex-basis: 100%;}\n.anim-track {touch-action: none; cursor: pointer;}\n.anim-bar {position: absolute; background: #ff7f0e; border-radius: 2px;\n  pointer-events: none;}\n.anim-track:not(.anim-vertical) .anim-bar {top: calc(50% - 2px); height: 4px;}\n.anim-vertical .anim-bar {left: calc(50% - 2px); width: 4px;}\n.anim-dot {position: absolute; width: 14px; height: 14px; margin: -7px 0 0 -7px;\n  box-sizing: border-box; border-radius: 50%; background: #ff7f0e;\n  border: 2px solid white; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.35); cursor: grab;}\n.anim-track:not(.anim-vertical) .anim-dot {top: 50%;}\n.anim-vertical .anim-dot {left: 50%;}\n.anim-dot[data-tag]::after {content: attr(data-tag); position: absolute;\n  bottom: 15px; left: 50%; transform: translateX(-50%); font-size: 12px;\n  font-style: italic; color: #b35a00; white-space: nowrap; pointer-events: none;}\n.anim-footer {display: flex; flex-wrap: wrap; justify-content: center;\n  align-items: center; column-gap: 22px; row-gap: 6px; font-size: 12px;\n  white-space: nowrap;}\n.anim-footer > * {min-height: 26px; display: flex; align-items: center; gap: 8px;}\n.anim-toggle {display: flex; border: 1px solid #b8b8b8; border-radius: 6px;\n  overflow: hidden;}\n.anim-toggle button {min-width: 40px; height: 24px; border: none; padding: 0 10px;\n  font: inherit; color: inherit; background: white; cursor: pointer;}\n.anim-toggle button + button {border-left: 1px solid #b8b8b8;}\n.anim-toggle button:hover {background: #f0f0f0;}\n.anim-toggle button[aria-pressed=\"true\"] {background: #1f77b4; color: white;}\n.anim-hint {color: #6b6b6b;}\n.anim-footer > .anim-hint {display: block; min-height: 0;}\n.anim-footer > .anim-note {display: block; flex-basis: 100%; min-height: 0;\n  font-size: 11px; line-height: 1.2; color: #6b6b6b; white-space: normal;\n  text-align: center;}\n.anim-footer > .anim-note[hidden] {display: none;}\n.anim-note sub, .anim-note sup {line-height: 0;}\n.anim-math {white-space: nowrap;}\n.anim-header :focus-visible, .anim-footer :focus-visible,\n.anim-dot:focus-visible {outline: 2px solid #1f77b4;\n  outline-offset: 2px;}\n\n.anim-play {background: #2ca02c; font-size: 11px;}\n.anim-pause {background: #ff7f0e; font-size: 9px;}\n.anim-new {height: 26px; padding: 0 10px; font: inherit; color: inherit;\n  background: white; border: 1px solid #b8b8b8; border-radius: 6px;\n  cursor: pointer;}\n.anim-new:hover {background: #f0f0f0;}\n.anim-own {display: flex; align-items: center; gap: 8px;}\n.anim-own input {width: 110px; margin: 0; accent-color: #1f77b4; cursor: pointer;}\n.anim-own output {min-width: 30px;}\n.anim-readout > * {flex-basis: 100%; white-space: normal;}\n";
+document.head.appendChild(style);
+gd.style.position = "relative";
+
+// Header: law, parameters, unit of x; formulas; readout. Footer: toggles and
+// hint.
+var header = document.createElement("div");
+header.className = "anim-header";
+header.innerHTML = "<div class=\"anim-row\"><label class=\"anim-dist\"><i>X</i> ∼<select class=\"anim-select\"><option value=\"bin\">Bin(10, 0.9)</option><option value=\"pois\">Pois(2)</option><option value=\"exp\">Exp(1/3)</option><option value=\"unif\">Unif(0, 1)</option></select></label><div class=\"anim-params\"><div class=\"anim-group\" data-dist=\"bin\" hidden></div><div class=\"anim-group\" data-dist=\"pois\" hidden></div><div class=\"anim-group\" data-dist=\"exp\" hidden></div><div class=\"anim-group\" data-dist=\"unif\" hidden></div><button type=\"button\" class=\"anim-reset\" style=\"display:none\" title=\"Default parameters\" aria-label=\"Default parameters\">↺</button></div><label class=\"anim-unit\" style=\"display:none\">Unit of x<select class=\"anim-select\"><option>u</option></select></label></div><div class=\"anim-formulas\"></div><div class=\"anim-readout\" aria-live=\"polite\"></div>";
+gd.appendChild(header);
+var distList = header.querySelector(".anim-dist select");
+var unit = header.querySelector(".anim-unit select");
+var formulas = header.querySelector(".anim-formulas");
+var readout = header.querySelector(".anim-readout");
+var footer = document.createElement("div");
+footer.className = "anim-footer";
+footer.innerHTML = "<div><button type=\"button\" class=\"anim-btn anim-play\" title=\"Play (Space)\" aria-label=\"Play\">▶︎</button><button type=\"button\" class=\"anim-btn anim-pause\" title=\"Pause (Space)\" aria-label=\"Pause\">❚❚</button></div><button type=\"button\" class=\"anim-new\">New draws</button><div class=\"anim-view\"><span>View</span><div class=\"anim-toggle\" role=\"group\" aria-label=\"View\"><button type=\"button\" value=\"0\">Mean</button><button type=\"button\" value=\"1\">Standardized</button></div></div><span class=\"anim-hint\">Any law: the histogram turns into a bell. From which n?</span>";
+gd.appendChild(footer);
+
+// Parameters: one group of sliders per law (the others hidden), the values
+// shown in the unit of x (or its inverse, an inverse power, or none); a law
+// may keep two of them in order (LAWS[d].order: low, high, gap). The reset
+// button restores the defaults of the law. Both call the page's redraw().
+var DEFAULTS = JSON.parse(JSON.stringify(state.params));
+function showParams() {
+  header.querySelectorAll(".anim-param").forEach(function (p) {
+    var input = p.querySelector("input"), d = input.closest(".anim-group").dataset.dist;
+    var k = input.dataset.unit, u = " " + unit.value;
+    if (k === "inv") { u += "<sup>−1</sup>"; }
+    else if (k.indexOf("inv^") === 0) { u += "<sup>−" + k.slice(4) + "</sup>"; }
+    else if (k !== "x") { u = ""; }
+    p.querySelector("output").innerHTML = fmt(state.params[d][input.dataset.key], 1) + u;
+  });
+}
+header.querySelectorAll(".anim-param input").forEach(function (input) {
+  var d = input.closest(".anim-group").dataset.dist, key = input.dataset.key;
+  input.value = state.params[d][key];
+  input.addEventListener("input", function () {
+    var v = Number(input.value), p = state.params[d], o = LAWS[d].order;
+    if (o && key === o[0]) { v = Math.min(v, p[o[1]] - o[2]); }
+    if (o && key === o[1]) { v = Math.max(v, p[o[0]] + o[2]); }
+    v = Number(v.toFixed(1));
+    p[key] = v;
+    input.value = v;
+    showParams();
+    redraw();
+  });
+});
+header.querySelector(".anim-reset").addEventListener("click", function () {
+  var d = state.dist;
+  state.params[d] = Object.assign({}, DEFAULTS[d]);
+  header.querySelectorAll(".anim-param input").forEach(function (input) {
+    if (input.closest(".anim-group").dataset.dist === d) {
+      input.value = state.params[d][input.dataset.key];
+    }
+  });
+  showParams();
+  redraw();
+});
+unit.addEventListener("change", function () {
+  var layout = {};
+  Object.keys(UNIT_TITLES).forEach(function (k) {
+    layout[k] = UNIT_TITLES[k].split("__UNIT__").join(unit.value);
+  });
+  Plotly.relayout(gd, layout);
+  showParams();
+});
+// Law: its sliders, formulas and x axes (the page's selectLaw does the rest)
+function showLaw(d) {
+  state.dist = d;
+  distList.value = d;
+  header.querySelectorAll(".anim-group").forEach(function (g) {
+    g.hidden = g.dataset.dist !== d;
+  });
+  formulas.innerHTML = LAWS[d].formulas;
+  Plotly.relayout(gd, LAWS[d].axes[state.zoom]);
+}
+distList.addEventListener("change", function () {
+  selectLaw(distList.value);
+  if (history.replaceState) { history.replaceState(null, "", "#" + distList.value); }
+});
+// Zoom on x (state.zoom: 0, the full range; 1, zoomed): the x axes of the
+// law (and, through the ranges of the tracks, the dots)
+toggle(footer.querySelectorAll(".anim-zoom button"), state.zoom, function (z) {
+  state.zoom = z;
+  Plotly.relayout(gd, LAWS[state.dist].axes[z]);
+  redraw();
+});
+
+// Draggable dots on an axis (a track): spec {name, label, n (dots), vertical,
+// step (snap and arrow keys; Shift: ten), digits, tags (labels shown, or
+// none)}; hooks {range(): the axis range, values(): the values of the dots,
+// set(i, v): dot i moved to v, pick(v, values): the dot a press at v grabs
+// (null: the nearer)}
+function makeTrack(spec, hooks) {
+  var el = document.createElement("div"), bar = document.createElement("div");
+  var tr = {name: spec.name, el: el, bar: bar, dots: [], hooks: hooks, digits: spec.digits};
+  el.className = "anim-track" + (spec.vertical ? " anim-vertical" : "");
+  bar.className = "anim-bar";
+  el.appendChild(bar);
+  for (var j = 0; j < spec.n; j++) {
+    (function (i) {
+      var dot = document.createElement("div");
+      dot.className = "anim-dot";
+      dot.tabIndex = 0;
+      dot.setAttribute("role", "slider");
+      dot.setAttribute("aria-label", spec.label);
+      dot.setAttribute("aria-orientation", spec.vertical ? "vertical" : "horizontal");
+      if (spec.tags) { dot.setAttribute("data-tag", spec.tags[i]); }
+      dot.addEventListener("keydown", function (e) {
+        var d = {ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1}[e.key];
+        if (!d) { return; }
+        e.preventDefault();
+        hooks.set(i, hooks.values()[i] + d * spec.step * (e.shiftKey ? 10 : 1));
+      });
+      el.appendChild(dot);
+      tr.dots.push(dot);
+    })(j);
+  }
+  // Value under the pointer (the page may be scaled: measured on screen)
+  var at = function (e) {
+    var g = LAYOUTS[state.layout].tracks[tr.name], r = el.getBoundingClientRect();
+    var range = hooks.range();
+    var s = (g.vertical ? r.height : r.width) / (g.len + 2 * TRACK_PAD);
+    var t = ((g.vertical ? r.bottom - e.clientY : e.clientX - r.left) / s - TRACK_PAD) / g.len;
+    t = clamp(0, 1)(t);
+    return range[0] + t * (range[1] - range[0]);
+  };
+  // A press moves the dot it grabs there, then drags it
+  var drag = null;
+  el.addEventListener("pointerdown", function (e) {
+    e.preventDefault();
+    var v = at(e), vals = hooks.values();
+    drag = hooks.pick ? hooks.pick(v, vals) : null;
+    if (drag === null) {
+      drag = 0;
+      vals.forEach(function (w, i) {
+        if (Math.abs(v - w) < Math.abs(v - vals[drag])) { drag = i; }
+      });
+    }
+    el.setPointerCapture(e.pointerId);
+    tr.dots[drag].focus({preventScroll: true});
+    hooks.set(drag, v);
+  });
+  el.addEventListener("pointermove", function (e) {
+    if (drag !== null) { hooks.set(drag, at(e)); }
+  });
+  var end = function () { drag = null; };
+  el.addEventListener("pointerup", end);
+  el.addEventListener("pointercancel", end);
+  gd.appendChild(el);
+  tracks.push(tr);
+  return tr;
+}
+// Place the dots of a track at vals, the bar from bar[0] to bar[1] (null: no
+// bar), the dots not shown hidden (shown: booleans, or all)
+function placeTrack(tr, vals, bar, shown) {
+  var g = LAYOUTS[state.layout].tracks[tr.name], range = tr.hooks.range();
+  var pos = function (v) {
+    var t = (v - range[0]) / (range[1] - range[0]);
+    return TRACK_PAD + (g.vertical ? 1 - t : t) * g.len;
+  };
+  tr.dots.forEach(function (dot, i) {
+    dot.style[g.vertical ? "top" : "left"] = pos(vals[i]) + "px";
+    dot.style.display = shown && !shown[i] ? "none" : "";
+    dot.setAttribute("aria-valuenow", vals[i].toFixed(tr.digits));
+  });
+  var a = bar ? pos(bar[0]) : 0, b = bar ? pos(bar[1]) : 0;
+  tr.bar.style[g.vertical ? "top" : "left"] = Math.min(a, b) + "px";
+  tr.bar.style[g.vertical ? "height" : "width"] = Math.abs(b - a) + "px";
+}
+
+// Layouts: sizes, panels and titles (relayout), the header, footer and tracks
+function applyLayout(name) {
+  var L = LAYOUTS[name];
+  state.layout = name;
+  gd.classList.toggle("tall", name === "tall");
+  gd.style.width = L.width + "px";
+  gd.style.height = L.height + "px";
+  header.style.cssText = L.header;
+  footer.style.cssText = L.footer;
+  tracks.forEach(function (tr) { tr.el.style.cssText = L.tracks[tr.name].box; });
+  placeAll();
+  return Plotly.relayout(gd, L.relayout);
+}
+// Fit to the window: the layout that shows larger (the first if equal), as
+// one box scaled by a CSS transform (the plot is vector, sharp at any scale
+// and pixel density), up to 1.5 times its size, centred, with a
+// small margin
+var PAD = 8, box = gd.parentNode;
+document.body.style.margin = "0";
+box.style.overflow = "hidden";
+box.style.margin = PAD + "px auto";
+gd.style.transformOrigin = "0 0";
+function fit() {
+  var best = null, s = 0;
+  Object.keys(LAYOUTS).forEach(function (name) {
+    var L = LAYOUTS[name];
+    var k = Math.min((window.innerWidth - 2 * PAD) / L.width,
+                     (window.innerHeight - 2 * PAD) / L.height, 1.5);
+    if (best === null || k > s) { best = name; s = k; }
+  });
+  var done = best !== state.layout ? applyLayout(best) : Promise.resolve();
+  gd.style.transform = "scale(" + s + ")";
+  box.style.width = LAYOUTS[best].width * s + "px";
+  box.style.height = LAYOUTS[best].height * s + "px";
+  return done;
+}
+window.addEventListener("resize", function () { fit(); });
+// Start (called at the end of the page script): the law of the URL hash, the
+// layout (the first one replots the figure: draw once it is done)
+function start() {
+  Object.keys(LAWS).forEach(function (d) {
+    if (location.hash === "#" + d) { state.dist = d; }
+  });
+  return fit().then(function () {
+    showParams();
+    selectLaw(state.dist);
+  });
+}
+
+var TR = {"pmf": 0, "pdf": 1, "mu": 2, "hist": 3, "normal": 4}, VIEWS = [{"name":"Mean","title":"<i>X̄</i><sub><i>n</i></sub>, <i>n</i> = %n, and N(<i>μ</i>, <i>σ</i>²/<i>n</i>)","x":"<i>X̄</i><sub><i>n</i></sub>"},{"name":"Standardized","title":"<i>Z</i><sub><i>n</i></sub>, <i>n</i> = %n, and N(0, 1)","x":"<i>Z</i><sub><i>n</i></sub> [–]"}], LAWDATA = {"bin":{"label":"Bin(10, 0.9)","unit":"[successes]","range":[3.5,10.5],"discrete":true,"mu":9.0,"sd":0.9486832980505131,"k":[0,1,2,3,4,5,6,7,8,9,10],"pmf":[1e-10,9e-09,3.645e-07,8.748e-06,0.000137781,0.0014880348,0.011160261,0.057395628,0.1937102445,0.387420489,0.3486784401],"cdf":[1e-10,9.1e-09,3.736e-07,9.1216e-06,0.0001469026,0.0016349374,0.0127951984,0.0701908264,0.2639010709,0.6513215599,1.0]},"pois":{"label":"Pois(2)","unit":"[events]","range":[-0.5,9.5],"discrete":true,"mu":2.0,"sd":1.4142135623730951,"k":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30],"pmf":[0.135335283237,0.270670566473,0.270670566473,0.180447044315,0.090223522158,0.036089408863,0.012029802954,0.003437086558,0.00085927164,0.000190949253,3.8189851e-05,6.943609e-06,1.157268e-06,1.78041e-07,2.5434e-08,3.391e-09,4.24e-10,5e-11,6e-12,1e-12,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"cdf":[0.135335283237,0.40600584971,0.676676416183,0.857123460499,0.947346982656,0.983436391519,0.995466194474,0.998903281032,0.999762552672,0.999953501925,0.999991691776,0.999998635385,0.999999792653,0.999999970694,0.999999996129,0.99999999952,0.999999999944,0.999999999994,0.999999999999,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0]},"exp":{"label":"Exp(1/3)","unit":"[u]","range":[0,15],"discrete":false,"mu":3.0,"sd":3.0,"x":[0.0,0.0625,0.125,0.1875,0.25,0.3125,0.375,0.4375,0.5,0.5625,0.625,0.6875,0.75,0.8125,0.875,0.9375,1.0,1.0625,1.125,1.1875,1.25,1.3125,1.375,1.4375,1.5,1.5625,1.625,1.6875,1.75,1.8125,1.875,1.9375,2.0,2.0625,2.125,2.1875,2.25,2.3125,2.375,2.4375,2.5,2.5625,2.625,2.6875,2.75,2.8125,2.875,2.9375,3.0,3.0625,3.125,3.1875,3.25,3.3125,3.375,3.4375,3.5,3.5625,3.625,3.6875,3.75,3.8125,3.875,3.9375,4.0,4.0625,4.125,4.1875,4.25,4.3125,4.375,4.4375,4.5,4.5625,4.625,4.6875,4.75,4.8125,4.875,4.9375,5.0,5.0625,5.125,5.1875,5.25,5.3125,5.375,5.4375,5.5,5.5625,5.625,5.6875,5.75,5.8125,5.875,5.9375,6.0,6.0625,6.125,6.1875,6.25,6.3125,6.375,6.4375,6.5,6.5625,6.625,6.6875,6.75,6.8125,6.875,6.9375,7.0,7.0625,7.125,7.1875,7.25,7.3125,7.375,7.4375,7.5,7.5625,7.625,7.6875,7.75,7.8125,7.875,7.9375,8.0,8.0625,8.125,8.1875,8.25,8.3125,8.375,8.4375,8.5,8.5625,8.625,8.6875,8.75,8.8125,8.875,8.9375,9.0,9.0625,9.125,9.1875,9.25,9.3125,9.375,9.4375,9.5,9.5625,9.625,9.6875,9.75,9.8125,9.875,9.9375,10.0,10.0625,10.125,10.1875,10.25,10.3125,10.375,10.4375,10.5,10.5625,10.625,10.6875,10.75,10.8125,10.875,10.9375,11.0,11.0625,11.125,11.1875,11.25,11.3125,11.375,11.4375,11.5,11.5625,11.625,11.6875,11.75,11.8125,11.875,11.9375,12.0,12.0625,12.125,12.1875,12.25,12.3125,12.375,12.4375,12.5,12.5625,12.625,12.6875,12.75,12.8125,12.875,12.9375,13.0,13.0625,13.125,13.1875,13.25,13.3125,13.375,13.4375,13.5,13.5625,13.625,13.6875,13.75,13.8125,13.875,13.9375,14.0,14.0625,14.125,14.1875,14.25,14.3125,14.375,14.4375,14.5,14.5625,14.625,14.6875,14.75,14.8125,14.875,14.9375,15.0],"pdf":[0.333333333,0.326460727,0.319729819,0.313137688,0.306681472,0.300358369,0.294165634,0.28810058,0.282160575,0.276343039,0.270645449,0.26506533,0.259600261,0.25424787,0.249005833,0.243871876,0.23884377,0.233919333,0.229096426,0.224372958,0.219746877,0.215216175,0.210778887,0.206433087,0.202176887,0.19800844,0.193925938,0.189927608,0.186011715,0.182176559,0.178420476,0.174741835,0.17113904,0.167610526,0.164154763,0.160770249,0.157455518,0.154209128,0.151029672,0.14791577,0.14486607,0.141879247,0.138954007,0.136089078,0.133283218,0.130535209,0.127843858,0.125207996,0.12262648,0.12009819,0.117622027,0.115196918,0.112821808,0.110495669,0.108217489,0.105986281,0.103801075,0.101660923,0.099564896,0.097512085,0.095501599,0.093532564,0.091604127,0.08971545,0.087865713,0.086054113,0.084279865,0.082542198,0.080840358,0.079173606,0.077541219,0.075942489,0.07437672,0.072843234,0.071341366,0.069870462,0.068429886,0.067019011,0.065637225,0.064283929,0.062958534,0.061660467,0.060389162,0.05914407,0.057924648,0.056730368,0.055560711,0.054415171,0.053293249,0.052194458,0.051118322,0.050064374,0.049032156,0.04802122,0.047031127,0.046061448,0.045111761,0.044181655,0.043270726,0.042378578,0.041504824,0.040649085,0.039810989,0.038990174,0.038186281,0.037398964,0.036627878,0.035872692,0.035133075,0.034408707,0.033699275,0.033004469,0.032323989,0.031657539,0.03100483,0.030365578,0.029739506,0.029126342,0.02852582,0.02793768,0.027361666,0.026797528,0.026245022,0.025703907,0.025173948,0.024654916,0.024146586,0.023648736,0.02316115,0.022683618,0.022215931,0.021757887,0.021309287,0.020869936,0.020439643,0.020018223,0.019605491,0.019201268,0.01880538,0.018417654,0.018037922,0.017666019,0.017301785,0.01694506,0.016595689,0.016253523,0.01591841,0.015590207,0.015268771,0.014953963,0.014645645,0.014343683,0.014047948,0.01375831,0.013474643,0.013196826,0.012924736,0.012658256,0.01239727,0.012141666,0.011891331,0.011646158,0.011406039,0.011170872,0.010940553,0.010714982,0.010494063,0.010277698,0.010065794,0.00985826,0.009655004,0.009455939,0.009260978,0.009070037,0.008883032,0.008699884,0.008520511,0.008344837,0.008172784,0.008004279,0.007839249,0.00767762,0.007519325,0.007364293,0.007212457,0.007063752,0.006918113,0.006775476,0.006635781,0.006498965,0.006364971,0.006233739,0.006105213,0.005979337,0.005856056,0.005735317,0.005617067,0.005501255,0.005387832,0.005276746,0.005167951,0.005061399,0.004957044,0.004854841,0.004754745,0.004656712,0.004560701,0.004466669,0.004374576,0.004284382,0.004196047,0.004109534,0.004024804,0.003941822,0.00386055,0.003780954,0.003702999,0.003626651,0.003551877,0.003478645,0.003406923,0.00333668,0.003267885,0.003200508,0.003134521,0.003069894,0.003006599,0.00294461,0.002883898,0.002824439,0.002766205,0.002709172,0.002653315,0.002598609,0.002545031,0.002492558,0.002441167,0.002390836,0.002341542,0.002293264,0.002245982]},"unif":{"label":"Unif(0, 1)","unit":"[u]","range":[-0.1,1.1],"discrete":false,"mu":0.5,"sd":0.28867513459481287,"x":[-0.1,-0.095,-0.09,-0.085,-0.08,-0.075,-0.07,-0.065,-0.06,-0.055,-0.05,-0.045,-0.04,-0.035,-0.03,-0.025,-0.02,-0.015,-0.01,-0.005,0.0,0.005,0.01,0.015,0.02,0.025,0.03,0.035,0.04,0.045,0.05,0.055,0.06,0.065,0.07,0.075,0.08,0.085,0.09,0.095,0.1,0.105,0.11,0.115,0.12,0.125,0.13,0.135,0.14,0.145,0.15,0.155,0.16,0.165,0.17,0.175,0.18,0.185,0.19,0.195,0.2,0.205,0.21,0.215,0.22,0.225,0.23,0.235,0.24,0.245,0.25,0.255,0.26,0.265,0.27,0.275,0.28,0.285,0.29,0.295,0.3,0.305,0.31,0.315,0.32,0.325,0.33,0.335,0.34,0.345,0.35,0.355,0.36,0.365,0.37,0.375,0.38,0.385,0.39,0.395,0.4,0.405,0.41,0.415,0.42,0.425,0.43,0.435,0.44,0.445,0.45,0.455,0.46,0.465,0.47,0.475,0.48,0.485,0.49,0.495,0.5,0.505,0.51,0.515,0.52,0.525,0.53,0.535,0.54,0.545,0.55,0.555,0.56,0.565,0.57,0.575,0.58,0.585,0.59,0.595,0.6,0.605,0.61,0.615,0.62,0.625,0.63,0.635,0.64,0.645,0.65,0.655,0.66,0.665,0.67,0.675,0.68,0.685,0.69,0.695,0.7,0.705,0.71,0.715,0.72,0.725,0.73,0.735,0.74,0.745,0.75,0.755,0.76,0.765,0.77,0.775,0.78,0.785,0.79,0.795,0.8,0.805,0.81,0.815,0.82,0.825,0.83,0.835,0.84,0.845,0.85,0.855,0.86,0.865,0.87,0.875,0.88,0.885,0.89,0.895,0.9,0.905,0.91,0.915,0.92,0.925,0.93,0.935,0.94,0.945,0.95,0.955,0.96,0.965,0.97,0.975,0.98,0.985,0.99,0.995,1.0,1.005,1.01,1.015,1.02,1.025,1.03,1.035,1.04,1.045,1.05,1.055,1.06,1.065,1.07,1.075,1.08,1.085,1.09,1.095,1.1],"pdf":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0]}}, N_VALUES = [1, 2, 3, 5, 10, 20, 30, 50, 100];
+var M = 20000, BINS = 60, Z_RANGE = [-4, 4], Z_TOP = 0.7;
+var STEP_MS = 1200, SEED = null, READOUT = "<span><i>n</i> = <b>$n</b>: <i>E</i>(<i>X̄</i><sub><i>n</i></sub>) = $mu, SD(<i>X̄</i><sub><i>n</i></sub>) = <i>σ</i>/√<i>n</i> = $sd; simulated: $smu and $ssd</span><span>Distance of <i>Z</i><sub><i>n</i></sub> to N(0, 1): max |<i>F</i>(<i>z</i>) − Φ(<i>z</i>)| = <b>$dist</b> ($M simulated means)</span>";
+var sums = null, playing = false, last = null, acc = 0;
+
+// Random numbers: Math.random, or a generator seeded with SEED (mulberry32),
+// started once per load
+function generator() {
+  if (SEED === null) { return Math.random; }
+  var a = SEED >>> 0;
+  return function () {
+    a = (a + 0x6D2B79F5) >>> 0;
+    var t = Math.imul(a ^ (a >>> 15), a | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+var random = generator();
+
+// One draw of the law: inversion of the CDF (discrete laws), or of the
+// continuous CDF (Exp(1/3): −3 ln(1 − U); Unif(0, 1): U)
+function sampler(L, d) {
+  if (L.discrete) {
+    var cdf = L.cdf, kmax = cdf.length - 1;
+    return function () {
+      var u = random(), k = 0;
+      while (k < kmax && u > cdf[k]) { k++; }
+      return L.k[k];
+    };
+  }
+  if (d === "exp") { return function () { return -L.mu * Math.log(1 - random()); }; }
+  return function () { return random(); };
+}
+// M sums of n draws (the means are sums/n)
+function drawMeans() {
+  var d = state.dist, L = LAWDATA[d], n = N_VALUES[state.ni], one = sampler(L, d);
+  sums = new Float64Array(M);
+  for (var j = 0; j < M; j++) {
+    var s = 0;
+    for (var i = 0; i < n; i++) { s += one(); }
+    sums[j] = s;
+  }
+}
+// The normal CDF (Zelen and Severo, 26.2.17: error below 7.5e-8)
+function Phi(z) {
+  var t = 1 / (1 + 0.2316419 * Math.abs(z));
+  var p = t * (0.319381530 + t * (-0.356563782 + t * (1.781477937 +
+    t * (-1.821255978 + t * 1.330274429))));
+  var q = Math.exp(-z * z / 2) / Math.sqrt(2 * Math.PI) * p;
+  return z >= 0 ? 1 - q : q;
+}
+function phi(z) { return Math.exp(-z * z / 2) / Math.sqrt(2 * Math.PI); }
+
+// Histogram of the M means (or their standardized values), as densities: on
+// the lattice k/n of a discrete law (m points merged, about BINS bins per
+// axis), equal bins otherwise; to(x): the axis value of a mean
+function histogram(L, n, range, to, scale) {
+  var counts = {}, x = [], y = [], w;
+  if (L.discrete) {
+    var span = (range[1] - range[0]) / scale;
+    var m = Math.max(1, Math.ceil(n * span / BINS)), start = -0.5;
+    w = m / n;
+    for (var j = 0; j < M; j++) {
+      var b = Math.floor((sums[j] - start) / m);
+      counts[b] = (counts[b] || 0) + 1;
+    }
+    Object.keys(counts).forEach(function (b) {
+      x.push(to((start + (Number(b) + 0.5) * m) / n));
+      y.push(counts[b] / M / (w * scale));
+    });
+    return {x: x, y: y, w: w * scale * 0.92};
+  }
+  w = (range[1] - range[0]) / BINS;
+  for (var j2 = 0; j2 < M; j2++) {
+    var b2 = Math.floor((to(sums[j2] / n) - range[0]) / w);
+    counts[b2] = (counts[b2] || 0) + 1;
+  }
+  Object.keys(counts).forEach(function (b) {
+    x.push(range[0] + (Number(b) + 0.5) * w);
+    y.push(counts[b] / M / w);
+  });
+  return {x: x, y: y, w: w * 0.92};
+}
+
+// Both panels, the titles and the readout
+function draw() {
+  var d = state.dist, L = LAWDATA[d], n = N_VALUES[state.ni], sdn = L.sd / Math.sqrt(n);
+  var std = state.view === 1;
+  var range = std ? Z_RANGE : L.range;
+  var to = std ? function (v) { return (v - L.mu) / sdn; } : function (v) { return v; };
+  // Scale of the axis per unit of X̄ (1, or 1/σₙ standardized)
+  var h = histogram(L, n, range, to, std ? 1 / sdn : 1);
+  var cx = [], cy = [];
+  for (var i = 0; i <= 240; i++) {
+    var v = range[0] + (range[1] - range[0]) * i / 240;
+    cx.push(v);
+    cy.push(std ? phi(v) : phi((v - L.mu) / sdn) / sdn);
+  }
+  var top = Z_TOP;
+  if (!std) {
+    top = 0;
+    h.y.forEach(function (v) { top = Math.max(top, v); });
+    cy.forEach(function (v) { top = Math.max(top, v); });
+    top *= 1.12;
+  }
+  // The law of Xⱼ: bars (PMF) or a curve (PDF), and μ
+  var lx = L.discrete ? L.k : L.x, ly = L.discrete ? L.pmf : L.pdf, ltop = 0;
+  ly.forEach(function (v) { ltop = Math.max(ltop, v); });
+  ltop *= 1.15;
+  Plotly.restyle(gd, {width: [h.w]}, [TR.hist]);
+  Plotly.update(gd, {
+    x: [L.discrete ? lx : [], L.discrete ? [] : lx, [L.mu, L.mu], h.x, cx],
+    y: [L.discrete ? ly : [], L.discrete ? [] : ly, [0, ltop], h.y, cy]
+  }, {
+    "xaxis.range": L.range, "xaxis.dtick": niceStep(L.range[1] - L.range[0]),
+    "xaxis.title.text": "<i>x</i> " + L.unit,
+    "yaxis.range": [0, ltop], "yaxis.dtick": niceStep(ltop),
+    "annotations[2].text": L.discrete ? "<i>p</i><sub><i>X</i></sub>(<i>x</i>)" : "<i>f</i><sub><i>X</i></sub>(<i>x</i>)",
+    "annotations[3].text": L.discrete ? "[–]" : inverse(L.unit),
+    "xaxis2.range": range, "xaxis2.dtick": niceStep(range[1] - range[0]),
+    "xaxis2.title.text": std ? VIEWS[1].x : VIEWS[0].x + " " + L.unit,
+    "yaxis2.range": [0, top], "yaxis2.dtick": niceStep(top),
+    "annotations[5].text": std ? "[–]" : inverse(L.unit),
+    "annotations[1].text": VIEWS[state.view].title.replace("%n", n)
+  }, [TR.pmf, TR.pdf, TR.mu, TR.hist, TR.normal]);
+  // Simulated mean and SD, distance of the standardized means to Φ
+  var sm = 0, ss = 0;
+  for (var j = 0; j < M; j++) { var x = sums[j] / n; sm += x; ss += x * x; }
+  sm /= M;
+  var ssd = Math.sqrt(Math.max(0, ss / M - sm * sm));
+  var parts = {
+    "$n": String(n), "$mu": fmt(L.mu, 3), "$sd": fmt(sdn, 3), "$smu": fmt(sm, 3),
+    "$ssd": fmt(ssd, 3), "$dist": fmt(distance(L, n), 3),
+    "$M": String(M).replace(/\B(?=(\d{3})+(?!\d))/g, ",")
+  };
+  var text = READOUT;
+  Object.keys(parts).forEach(function (k) { text = text.split(k).join(parts[k]); });
+  readout.innerHTML = text;
+}
+// The inverse of a unit, "[u]" -> "[u⁻¹]" (densities)
+function inverse(u) { return u.slice(0, -1) + "<sup>−1</sup>]"; }
+// max |F(z) − Φ(z)| over the standardized means (both sides of each jump)
+function distance(L, n) {
+  var sdn = L.sd / Math.sqrt(n), z = new Float64Array(M), dmax = 0;
+  for (var j = 0; j < M; j++) { z[j] = (sums[j] / n - L.mu) / sdn; }
+  z.sort();
+  for (var i = 0; i < M; ) {
+    var k = i;
+    while (k + 1 < M && z[k + 1] === z[i]) { k++; }
+    var p = Phi(z[i]);
+    dmax = Math.max(dmax, Math.abs(i / M - p), Math.abs((k + 1) / M - p));
+    i = k + 1;
+  }
+  return dmax;
+}
+// A tick step of about 5 per range
+function niceStep(span) {
+  var raw = span / 5, p = Math.pow(10, Math.floor(Math.log10(raw)));
+  var k = raw / p;
+  return (k < 1.5 ? 1 : k < 3 ? 2 : k < 7 ? 5 : 10) * p;
+}
+function redraw() { drawMeans(); draw(); }
+function selectLaw(d) { showLaw(d); stop(); redraw(); }
+function placeAll() {}
+
+// n: a slider of the header row, on N_VALUES
+var nSlider = (function () {
+  var el = document.createElement("label"), input = document.createElement("input"),
+    out = document.createElement("output");
+  el.className = "anim-own";
+  el.innerHTML = "<i>n</i>";
+  input.type = "range";
+  input.min = 0;
+  input.max = N_VALUES.length - 1;
+  input.step = 1;
+  input.value = state.ni;
+  el.appendChild(input);
+  el.appendChild(out);
+  header.querySelector(".anim-row").appendChild(el);
+  input.addEventListener("input", function () { stop(); setN(Number(input.value)); });
+  return {input: input, out: out};
+})();
+function setN(i) {
+  state.ni = i;
+  nSlider.input.value = i;
+  nSlider.out.textContent = N_VALUES[i];
+  redraw();
+}
+nSlider.out.textContent = N_VALUES[state.ni];
+
+// Views: the mean, or the standardized mean
+toggle(footer.querySelectorAll(".anim-view button"), state.view, function (v) {
+  state.view = v;
+  draw();
+});
+footer.querySelector(".anim-new").addEventListener("click", function () { stop(); redraw(); });
+
+// Play: the next n every STEP_MS, from the first (or the current) value to
+// the last; pause stops it (and so do the slider and a change of law)
+function stop() { playing = false; last = null; }
+function frame(now) {
+  if (!playing) { return; }
+  if (last !== null) {
+    acc += now - last;
+    if (acc >= STEP_MS) {
+      acc -= STEP_MS;
+      setN(state.ni + 1);
+      if (state.ni >= N_VALUES.length - 1) { stop(); return; }
+    }
+  }
+  last = now;
+  requestAnimationFrame(frame);
+}
+function play() {
+  if (playing) { return; }
+  if (state.ni >= N_VALUES.length - 1) { setN(0); }
+  playing = true;
+  last = null;
+  acc = 0;
+  requestAnimationFrame(frame);
+}
+footer.querySelector(".anim-play").addEventListener("click", play);
+footer.querySelector(".anim-pause").addEventListener("click", stop);
+document.addEventListener("keydown", function (e) {
+  var tag = (e.target.tagName || "").toLowerCase();
+  if (e.code !== "Space" || tag === "select" || tag === "button" || tag === "input") {
+    return;
+  }
+  e.preventDefault();
+  (playing ? stop : play)();
+});
+
+// Start: the law of the URL hash, the layout
+start();
+
+                        })                };            </script>        </div>
+</body>
+</html>
